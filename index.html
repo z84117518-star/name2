@@ -1,0 +1,4202 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELOX SPORT — Krossovkalar, Sport Kiyimlari va Aksessuarlar (UZS)</title>
+  <meta name="description" content="VELOX SPORT mustaqil onlayn do'koni: 50+ krossovkalar, sport kiyimlari va aksessuarlar. O'zbekiston bo'ylab yetkazib berish va namunaviy buyurtma tizimi." />
+  <meta property="og:title" content="VELOX SPORT — Krossovkalar va Sport Kiyimlari" />
+  <meta property="og:description" content="Chegaralarni buz. Oldinga intil. Krossovkalar, yugurish poyabzallari, sport kiyimlari va aksessuarlar katalogi." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM & CUSTOM PROPERTIES (style.css equivalent)
+       ========================================================================== */
+    :root {
+      --bg-page: #ffffff;
+      --bg-surface: #f5f5f5;
+      --bg-surface-alt: #ebebeb;
+      --bg-dark: #111111;
+      --bg-dark-elevated: #1c1c1c;
+      --text-primary: #111111;
+      --text-secondary: #555555;
+      --text-muted: #757575;
+      --text-inverse: #ffffff;
+      --accent: #e53935;
+      --accent-hover: #c62828;
+      --accent-soft: rgba(229, 57, 53, 0.1);
+      --success: #1b873f;
+      --border-light: #e5e5e5;
+      --border-dark: #2c2c2c;
+      --radius-none: 0px;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-pill: 9999px;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.16);
+      --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+      --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+      --transition-slow: 450ms cubic-bezier(0.22, 1, 0.36, 1);
+      --container-max: 1440px;
+      --header-height: 68px;
+      --promo-height: 36px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: transparent;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+    }
+
+    /* ==========================================================================
+       2. DISCLOSURE BANNER & PROMOTIONAL BAR
+       ========================================================================== */
+    .disclosure-bar {
+      background-color: var(--bg-dark-elevated);
+      color: #d4d4d4;
+      font-size: 0.75rem;
+      padding: 6px 16px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .disclosure-bar strong {
+      color: #ffffff;
+    }
+
+    .promo-bar {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      height: var(--promo-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 12px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border-light);
+      position: relative;
+      z-index: 60;
+    }
+
+    .promo-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--transition-fast);
+    }
+
+    .promo-btn:hover {
+      background-color: var(--bg-surface-alt);
+    }
+
+    .promo-text-wrap {
+      flex: 1;
+      text-align: center;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      padding: 0 8px;
+    }
+
+    /* ==========================================================================
+       3. STICKY HEADER, NAVIGATION & MEGA MENU
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      transition: box-shadow var(--transition-fast);
+    }
+
+    .site-header.scrolled {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 1.15rem;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-dark);
+      color: var(--text-inverse);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .brand-logo:hover .brand-mark {
+      background: var(--accent);
+      transform: skewX(-8deg);
+    }
+
+    .brand-sub {
+      display: none;
+      font-size: 0.625rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    @media (min-width: 1280px) {
+      .brand-sub {
+        display: block;
+      }
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      height: 100%;
+    }
+
+    @media (min-width: 1024px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .nav-item {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-link {
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 8px 10px;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .nav-link:hover,
+    .nav-link[aria-expanded="true"] {
+      background-color: var(--bg-surface);
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      position: relative;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .icon-btn:hover {
+      background-color: var(--bg-surface);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.94);
+    }
+
+    .badge-count {
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: var(--radius-pill);
+      background-color: var(--accent);
+      color: var(--text-inverse);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transform: scale(1);
+      transition: transform var(--transition-fast);
+    }
+
+    .badge-count.empty {
+      display: none;
+    }
+
+    .mobile-menu-toggle {
+      display: inline-flex;
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-menu-toggle {
+        display: none;
+      }
+    }
+
+    /* Mega Menu */
+    .mega-menu {
+      position: fixed;
+      top: calc(var(--promo-height) + var(--header-height) + 31px);
+      left: 0;
+      right: 0;
+      background-color: var(--bg-page);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: var(--shadow-lg);
+      padding: 28px 0 36px;
+      z-index: 48;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-8px);
+      transition: opacity var(--transition-fast), transform var(--transition-fast), visibility var(--transition-fast);
+    }
+
+    .mega-menu.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .mega-menu-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .mega-col-title {
+      font-size: 0.8125rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 0 0 12px;
+      color: var(--text-primary);
+    }
+
+    .mega-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mega-list button {
+      text-align: left;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      padding: 4px 0;
+      transition: color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .mega-list button:hover {
+      color: var(--text-primary);
+      transform: translateX(4px);
+    }
+
+    .mega-featured-card {
+      background: var(--bg-surface);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mega-featured-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .mega-featured-body {
+      padding: 12px;
+    }
+
+    .mega-featured-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+
+    .mega-featured-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION
+       ========================================================================== */
+    .hero-section {
+      padding-top: 16px;
+      padding-bottom: 32px;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+      min-height: 500px;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: end;
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 900px) {
+      .hero-card {
+        min-height: 580px;
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+      }
+    }
+
+    .hero-media {
+      position: relative;
+      width: 100%;
+      height: 300px;
+      overflow: hidden;
+      order: -1;
+    }
+
+    @media (min-width: 900px) {
+      .hero-media {
+        order: 2;
+        height: 100%;
+        min-height: 560px;
+      }
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .hero-card:hover .hero-media img {
+      transform: scale(1.03);
+    }
+
+    .hero-content {
+      padding: 28px 24px 36px;
+      z-index: 2;
+      background: linear-gradient(180deg, rgba(17, 17, 17, 0) 0%, rgba(17, 17, 17, 0.92) 30%, #111111 100%);
+    }
+
+    @media (min-width: 900px) {
+      .hero-content {
+        padding: 48px 56px;
+        background: none;
+      }
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: var(--text-inverse);
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 5vw, 4.25rem);
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      margin: 0 0 16px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+      color: #d4d4d4;
+      max-width: 520px;
+      margin: 0 0 28px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 700;
+      transition: transform var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--text-inverse);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-light {
+      background-color: var(--text-inverse);
+      color: var(--text-primary);
+    }
+
+    .btn-light:hover {
+      background-color: var(--bg-surface);
+    }
+
+    .btn-dark {
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+    }
+
+    .btn-dark:hover {
+      background-color: #2b2b2b;
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--border-light);
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--text-primary);
+      background-color: var(--bg-surface);
+    }
+
+    .btn-outline-light {
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      color: var(--text-inverse);
+      background-color: transparent;
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--text-inverse);
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.8125rem;
+    }
+
+    /* ==========================================================================
+       5. SECTIONS, CATEGORIES & EDITORIAL BANNERS
+       ========================================================================== */
+    .section-block {
+      padding: 44px 0;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: clamp(1.4rem, 2.8vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin: 0;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin: 4px 0 0;
+    }
+
+    .category-group-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tab-pill {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 700;
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .tab-pill:hover {
+      background-color: var(--bg-surface-alt);
+    }
+
+    .tab-pill.active {
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .category-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .category-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+      min-height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.72;
+      transition: transform var(--transition-slow), opacity var(--transition-base);
+    }
+
+    .category-card:hover img {
+      transform: scale(1.06);
+      opacity: 0.58;
+    }
+
+    .category-card-overlay {
+      position: relative;
+      z-index: 2;
+      padding: 20px;
+      background: linear-gradient(180deg, transparent 0%, rgba(17, 17, 17, 0.88) 100%);
+    }
+
+    .category-card-tag {
+      font-size: 0.6875rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ff8a80;
+      margin-bottom: 4px;
+    }
+
+    .category-card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+    }
+
+    .category-card-desc {
+      font-size: 0.825rem;
+      color: #e0e0e0;
+      margin: 0 0 12px;
+    }
+
+    .category-card-cta {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-inverse);
+    }
+
+    /* Editorial Storytelling Band */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .editorial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .editorial-grid-5 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .editorial-card {
+      background-color: var(--bg-surface);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border-light);
+    }
+
+    .editorial-card-media {
+      height: 220px;
+      overflow: hidden;
+      background: var(--bg-dark);
+    }
+
+    .editorial-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .editorial-card:hover .editorial-card-media img {
+      transform: scale(1.04);
+    }
+
+    .editorial-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .editorial-card-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .editorial-card-text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* Collection Strip */
+    .collection-pills-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scrollbar-width: thin;
+    }
+
+    /* ==========================================================================
+       6. CATALOG LAYOUT, SIDEBAR FILTERS & PRODUCT CARDS
+       ========================================================================== */
+    .catalog-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .catalog-layout {
+        grid-template-columns: 280px minmax(0, 1fr);
+      }
+    }
+
+    .filter-sidebar {
+      background-color: var(--bg-surface);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border: 1px solid var(--border-light);
+    }
+
+    .filter-sidebar.desktop-only {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      .filter-sidebar.desktop-only {
+        display: block;
+        position: sticky;
+        top: calc(var(--header-height) + 16px);
+      }
+    }
+
+    .mobile-filter-trigger {
+      display: inline-flex;
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-filter-trigger {
+        display: none;
+      }
+    }
+
+    .filter-group {
+      border-bottom: 1px solid var(--border-light);
+      padding: 14px 0;
+    }
+
+    .filter-group:last-of-type {
+      border-bottom: none;
+    }
+
+    .filter-group-title {
+      font-size: 0.875rem;
+      font-weight: 800;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .filter-options {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 210px;
+      overflow-y: auto;
+    }
+
+    .filter-checkbox {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      padding: 2px 0;
+    }
+
+    .filter-checkbox input {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .size-chip-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .size-chip {
+      padding: 6px 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      border: 1px solid #cccccc;
+      background-color: var(--bg-page);
+      text-align: center;
+      transition: all var(--transition-fast);
+    }
+
+    .size-chip.active,
+    .size-chip:hover {
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+      border-color: var(--bg-dark);
+    }
+
+    .color-swatch-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .color-swatch-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: var(--radius-pill);
+      border: 2px solid rgba(0, 0, 0, 0.18);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .color-swatch-btn.active {
+      transform: scale(1.15);
+      box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--accent);
+    }
+
+    .catalog-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background-color: var(--bg-surface);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      margin-bottom: 20px;
+    }
+
+    .catalog-count {
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    .catalog-sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .catalog-sort-select {
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #cccccc;
+      background-color: var(--bg-page);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (min-width: 480px) {
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .product-card {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-media-box {
+      position: relative;
+      background-color: var(--bg-surface);
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .product-media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .product-card:hover .product-media-box img {
+      transform: scale(1.06);
+    }
+
+    .product-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      z-index: 2;
+    }
+
+    .badge-tag {
+      font-size: 0.6875rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      letter-spacing: 0.03em;
+    }
+
+    .badge-new {
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+    }
+
+    .badge-sale {
+      background-color: var(--accent);
+      color: var(--text-inverse);
+    }
+
+    .badge-popular {
+      background-color: #ffffff;
+      color: var(--text-primary);
+      border: 1px solid var(--border-light);
+    }
+
+    .product-fav-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-pill);
+      background-color: rgba(255, 255, 255, 0.92);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      z-index: 2;
+      transition: transform var(--transition-fast), color var(--transition-fast);
+    }
+
+    .product-fav-btn:hover {
+      transform: scale(1.08);
+    }
+
+    .product-fav-btn.active {
+      color: var(--accent);
+    }
+
+    .product-quick-actions {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      display: flex;
+      gap: 6px;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity var(--transition-fast), transform var(--transition-fast);
+      z-index: 2;
+    }
+
+    .product-card:hover .product-quick-actions,
+    .product-card:focus-within .product-quick-actions {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (hover: none) {
+      .product-quick-actions {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .product-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .product-meta-line {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .product-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      margin: 0;
+      cursor: pointer;
+      line-height: 1.3;
+    }
+
+    .product-title:hover {
+      color: var(--accent);
+    }
+
+    .product-collection {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    .product-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .product-price {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .product-prev-price {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .product-card-footer {
+      padding: 0 14px 14px;
+    }
+
+    /* ==========================================================================
+       7. WHY SHOP WITH US, FAQ & SAMPLE REVIEWS
+       ========================================================================== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1100px) {
+      .features-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .feature-box {
+      background-color: var(--bg-surface);
+      padding: 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+    }
+
+    .feature-box-num {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .feature-box-title {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+    }
+
+    .feature-box-desc {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 900px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background-color: var(--bg-page);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-size: 0.95rem;
+      font-weight: 700;
+      background-color: var(--bg-surface);
+    }
+
+    .faq-panel {
+      padding: 0 20px 16px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      display: none;
+    }
+
+    .faq-item.open .faq-panel {
+      display: block;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .review-card {
+      background-color: var(--bg-surface);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border: 1px solid var(--border-light);
+    }
+
+    .sample-pill {
+      display: inline-block;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 10px;
+    }
+
+    /* ==========================================================================
+       8. FOOTER
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+      padding: 52px 0 28px;
+      margin-top: 48px;
+    }
+
+    .footer-top-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    @media (min-width: 768px) {
+      .footer-top-grid {
+        grid-template-columns: 1.4fr repeat(3, 1fr);
+      }
+    }
+
+    .footer-heading {
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 0 0 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      font-size: 0.85rem;
+      color: #bdbdbd;
+      text-align: left;
+      transition: color var(--transition-fast);
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: var(--text-inverse);
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+
+    .newsletter-input {
+      flex: 1;
+      min-width: 200px;
+      padding: 10px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid #3a3a3a;
+      background-color: var(--bg-dark-elevated);
+      color: var(--text-inverse);
+      font-size: 0.85rem;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.8rem;
+      color: #9e9e9e;
+    }
+
+    /* ==========================================================================
+       9. DRAWERS, MODALS, SEARCH OVERLAY & TOASTS
+       ========================================================================== */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.56);
+      z-index: 80;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition-fast), visibility var(--transition-fast);
+    }
+
+    .backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .slide-drawer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--bg-page);
+      z-index: 90;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      transition: transform var(--transition-base);
+    }
+
+    .slide-drawer.right {
+      right: 0;
+      transform: translateX(100%);
+    }
+
+    .slide-drawer.left {
+      left: 0;
+      transform: translateX(-100%);
+    }
+
+    .slide-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drawer-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .drawer-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .drawer-footer {
+      padding: 16px 20px;
+      border-top: 1px solid var(--border-light);
+      background-color: var(--bg-surface);
+    }
+
+    /* Search Overlay */
+    .search-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: var(--bg-page);
+      z-index: 95;
+      display: none;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .search-overlay.open {
+      display: flex;
+    }
+
+    .search-top-bar {
+      border-bottom: 1px solid var(--border-light);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      background-color: var(--bg-page);
+      z-index: 2;
+    }
+
+    .search-input-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background-color: var(--bg-surface);
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+    }
+
+    .search-input-box input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .search-input-box input:focus {
+      outline: none;
+    }
+
+    /* Modal Dialog */
+    .modal-dialog-wrap {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-dialog-wrap.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background-color: var(--bg-page);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 920px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      padding: 24px;
+    }
+
+    .modal-close-btn {
+      position: sticky;
+      top: 0;
+      float: right;
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      z-index: 5;
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .detail-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .detail-main-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-surface);
+    }
+
+    .detail-thumbs {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .detail-thumb {
+      width: 64px;
+      height: 52px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+
+    .detail-thumb.active {
+      border-color: var(--accent);
+    }
+
+    .cart-item-row {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .cart-item-img {
+      width: 76px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-surface);
+    }
+
+    .qty-stepper {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #cccccc;
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .qty-stepper button {
+      width: 28px;
+      height: 28px;
+      font-weight: 700;
+    }
+
+    .qty-stepper span {
+      padding: 0 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .form-field label {
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .form-field input,
+    .form-field select {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #cccccc;
+      font-size: 0.88rem;
+      background-color: var(--bg-page);
+    }
+
+    .form-error-msg {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      min-height: 16px;
+    }
+
+    /* Toast Container */
+    .toast-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: calc(100vw - 40px);
+    }
+
+    .toast-item {
+      background-color: var(--bg-dark);
+      color: var(--text-inverse);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      font-size: 0.85rem;
+      font-weight: 600;
+      border-left: 4px solid var(--accent);
+      animation: toastIn var(--transition-fast) ease-out;
+    }
+
+    @keyframes toastIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity var(--transition-base), transform var(--transition-base);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <!-- Namoyish va mustaqil do'kon haqida ogohlantirish -->
+  <div class="disclosure-bar" role="note">
+    <strong>VELOX SPORT</strong> — Mustaqil onlayn katalog (namoyish ma'lumotlari, UZS). Rasmiy Nike do'koni emas; real to'lov yoki haqiqiy ombor sinxronizatsiyasi amalga oshirilmaydi.
+  </div>
+
+  <!-- Yuqori aylanuvchi reklama paneli -->
+  <div class="promo-bar" aria-label="Aksiyalar va e'lonlar">
+    <button type="button" class="promo-btn" id="promoPrevBtn" aria-label="Oldingi e'lon">&lsaquo;</button>
+    <div class="promo-text-wrap" id="promoText" aria-live="polite">Yangi kolleksiya sotuvda!</div>
+    <button type="button" class="promo-btn" id="promoNextBtn" aria-label="Keyingi e'lon">&rsaquo;</button>
+  </div>
+
+  <!-- Asosiy navigatsiya paneli -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div style="display:flex;align-items:center;gap:8px;">
+        <button type="button" class="icon-btn mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyuni ochish" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="#top" class="brand-logo" aria-label="VELOX SPORT bosh sahifa">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3 16L10.5 4h3.6L7.4 15H21l-2.5 4H5.2L3 16z"></path>
+            </svg>
+          </span>
+          <span>
+            VELOX SPORT
+            <span class="brand-sub">Sport &amp; Krossovkalar</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Asosiy menyu">
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="yangi">Yangi mahsulotlar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="erkaklar">Erkaklar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="ayollar">Ayollar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="bolalar">Bolalar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="krossovkalar">Krossovkalar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="kiyimlar">Kiyimlar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-mega="aksessuarlar">Aksessuarlar</button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-quick-filter="sale" style="color:var(--accent);">Chegirmalar</button>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Qidiruvni ochish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openFavoritesBtn" aria-label="Sevimlilar ro'yxati">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count empty" id="favCountBadge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openAccountBtn" aria-label="Profil va sharhlar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="Savatni ochish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count empty" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Kengaytirilgan Mega Menyu -->
+    <div class="mega-menu" id="megaMenu" role="region" aria-label="Kategoriyalar bo'yicha tezkor menyu">
+      <div class="container">
+        <div class="mega-menu-grid" id="megaMenuContent"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Asosiy sahifa kontenti -->
+  <main id="top">
+    <!-- Hero bo'limi -->
+    <section class="hero-section" aria-label="Asosiy kampaniya">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <span class="hero-eyebrow">VELOX SPORT &bull; 2026 Kolleksiya</span>
+            <h1 class="hero-title">CHEGARALARNI BUZ. OLDINGA INTIL.</h1>
+            <p class="hero-subtitle">
+              Har bir qadamda yangi imkoniyat. O'zingizga mos uslubni kashf eting — 50+ krossovka, yugurish va mashg'ulot modellari so'mda (UZS).
+            </p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-light" id="heroExploreBtn">Kolleksiyani ko'rish</button>
+              <button type="button" class="btn btn-primary" id="heroShopBtn">Xarid qilish</button>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              id="heroImg"
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80"
+              alt="Qizil va qora sport krossovkasi dinamik uslubda"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kategoriyalar bo'limi -->
+    <section class="section-block reveal" id="categoriesSection" aria-label="Mahsulot kategoriyalari">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Kategoriyalar bo'yicha tanlang</h2>
+            <p class="section-subtitle">Erkaklar, Ayollar, Bolalar va Sport yo'nalishlari bo'yicha saralangan bo'limlar</p>
+          </div>
+        </div>
+
+        <div class="category-group-tabs" role="tablist" aria-label="Kategoriya guruhlari">
+          <button type="button" class="tab-pill active" data-cat-group="ERKAKLAR" role="tab" aria-selected="true">Erkaklar</button>
+          <button type="button" class="tab-pill" data-cat-group="AYOLLAR" role="tab" aria-selected="false">Ayollar</button>
+          <button type="button" class="tab-pill" data-cat-group="BOLALAR" role="tab" aria-selected="false">Bolalar</button>
+          <button type="button" class="tab-pill" data-cat-group="SPORT" role="tab" aria-selected="false">Sport &amp; Yo'nalishlar</button>
+          <button type="button" class="tab-pill" data-cat-group="BARCHASI" role="tab" aria-selected="false">Barcha kategoriyalar</button>
+        </div>
+
+        <div class="category-grid" id="categoryCardsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Tahririy hikoyalar bo'limi -->
+    <section class="section-block reveal" id="editorialSection" aria-label="Sport hikoyalari va texnologiyalar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Sport falsafasi va yangi avlod</h2>
+            <p class="section-subtitle">Harakat, tezlik va kundalik qulaylik uchun yaratilgan g'oyalar</p>
+          </div>
+        </div>
+
+        <div class="editorial-grid editorial-grid-5" id="editorialCardsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Kolleksiyalar bo'limi -->
+    <section class="section-block reveal" id="collectionsSection" aria-label="Maxsus kolleksiyalar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Maxsus kolleksiyalar</h2>
+            <p class="section-subtitle">Yangi mahsulotlar, eng ko'p sotilganlar, yugurish, basketbol va futbol liniyalari</p>
+          </div>
+        </div>
+
+        <div class="collection-pills-scroll" id="collectionTabsBar" role="tablist" aria-label="Kolleksiyalar ro'yxati"></div>
+      </div>
+    </section>
+
+    <!-- Asosiy Katalog va Filtrlar bo'limi -->
+    <section class="section-block" id="catalogSection" aria-label="Mahsulotlar katalogi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="catalogHeading">Barcha mahsulotlar katalogi</h2>
+            <p class="section-subtitle">52 ta namunaviy mahsulot kartochkasi &bull; Narxlar O'zbek so'mida (UZS)</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm mobile-filter-trigger" id="openMobileFiltersBtn">
+              Filtrlar
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="clearAllFiltersTopBtn">
+              Filtrlarni tozalash
+            </button>
+          </div>
+        </div>
+
+        <div class="catalog-layout">
+          <!-- Desktop Filtr Yon Paneli -->
+          <aside class="filter-sidebar desktop-only" id="desktopFilterSidebar" aria-label="Mahsulot filtrlari">
+            <div id="filterControlsContainer"></div>
+          </aside>
+
+          <!-- Mahsulotlar Ro'yxati -->
+          <div>
+            <div class="catalog-toolbar">
+              <div class="catalog-count" id="matchingCountLabel">0 ta mahsulot topildi</div>
+              <div class="catalog-sort-wrap">
+                <label for="sortSelect" style="font-size:0.82rem;font-weight:700;">Saralash:</label>
+                <select id="sortSelect" class="catalog-sort-select">
+                  <option value="featured">Tavsiya etilgan</option>
+                  <option value="newest">Eng yangi</option>
+                  <option value="price-asc">Narxi: arzonidan qimmatiga</option>
+                  <option value="price-desc">Narxi: qimmatidan arzoniga</option>
+                  <option value="popular">Eng mashhurlari</option>
+                  <option value="discount">Chegirmadagilar</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nima uchun bizni tanlashadi + FAQ + Namunaviy sharhlar -->
+    <section class="section-block reveal" id="whyUsSection" aria-label="Xarid afzalliklari">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Nima uchun VELOX SPORT?</h2>
+            <p class="section-subtitle">O'zbekiston mijozlari uchun mo'ljallangan qulay xarid tajribasi (namunaviy xizmat tavsifi)</p>
+          </div>
+        </div>
+
+        <div class="features-grid" id="whyUsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-block reveal" id="faqSection" aria-label="Ko'p beriladigan savollar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Ko'p beriladigan savollar (FAQ)</h2>
+            <p class="section-subtitle">O'lcham tanlash, yetkazib berish va namunaviy buyurtma jarayoni haqida</p>
+          </div>
+        </div>
+        <div class="faq-list" id="faqAccordion"></div>
+      </div>
+    </section>
+
+    <section class="section-block reveal" id="reviewsSection" aria-label="Namunaviy xaridor sharhlari">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Xaridorlar sharhlari (Namunaviy)</h2>
+            <p class="section-subtitle">Quyidagi fikrlar interfeys namoyishi uchun yaratilgan namunaviy sharhlardir</p>
+          </div>
+        </div>
+        <div class="reviews-grid" id="sampleReviewsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <div class="brand-logo" style="color:#fff;margin-bottom:12px;">
+            <span class="brand-mark" style="background:#fff;color:#111;">VS</span>
+            <span>VELOX SPORT</span>
+          </div>
+          <p style="font-size:0.84rem;color:#bdbdbd;max-width:340px;">
+            VELOX SPORT — krossovkalar, yugurish va kundalik sport kiyimlari katalogi. Mustaqil namoyish ilovasi; barcha narxlar UZS da ko'rsatilgan.
+          </p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email manzilingiz</label>
+            <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Email manzilingizni kiriting" required />
+            <button type="submit" class="btn btn-primary btn-sm">Obuna bo'lish</button>
+          </form>
+          <div id="newsletterFeedback" style="font-size:0.78rem;color:#81c784;margin-top:6px;"></div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Mahsulotlar</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-quick-filter="new">Yangi mahsulotlar</button></li>
+            <li><button type="button" data-quick-filter="erkaklar">Erkaklar</button></li>
+            <li><button type="button" data-quick-filter="ayollar">Ayollar</button></li>
+            <li><button type="button" data-quick-filter="bolalar">Bolalar</button></li>
+            <li><button type="button" data-quick-filter="sale">Chegirmalar</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Xaridorga yordam</h3>
+          <ul class="footer-links">
+            <li><a href="#faqSection">Yetkazib berish</a></li>
+            <li><a href="#faqSection">Qaytarish siyosati</a></li>
+            <li><a href="#faqSection">FAQ</a></li>
+            <li><button type="button" id="footerOpenAccountBtn">Aloqa va sharhlar</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Ijtimoiy tarmoqlar</h3>
+          <ul class="footer-links">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="copyrightYear">2026</span> VELOX SPORT. Barcha huquqlar himoyalangan (namoyish ilovasi).</span>
+        <span>Valyuta: UZS (O'zbek so'mi) &bull; Toshkent, O'zbekiston</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Qoraytirilgan fon -->
+  <div class="backdrop" id="backdropOverlay" aria-hidden="true"></div>
+
+  <!-- Mobil Navigatsiya Tortmasi -->
+  <aside class="slide-drawer left" id="mobileNavDrawer" aria-label="Mobil menyu">
+    <div class="drawer-header">
+      <h2 class="drawer-title">VELOX SPORT Menyu</h2>
+      <button type="button" class="icon-btn" id="closeMobileNavBtn" aria-label="Menyuni yopish">&times;</button>
+    </div>
+    <div class="drawer-body" id="mobileNavBody"></div>
+  </aside>
+
+  <!-- Mobil Filtr Tortmasi -->
+  <aside class="slide-drawer left" id="mobileFilterDrawer" aria-label="Mobil filtrlar">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Filtrlar</h2>
+      <button type="button" class="icon-btn" id="closeMobileFilterBtn" aria-label="Filtrlarni yopish">&times;</button>
+    </div>
+    <div class="drawer-body" id="mobileFilterBody"></div>
+    <div class="drawer-footer" style="display:flex;gap:8px;">
+      <button type="button" class="btn btn-outline btn-sm" id="mobileClearFiltersBtn" style="flex:1;">Tozalash</button>
+      <button type="button" class="btn btn-dark btn-sm" id="mobileApplyFiltersBtn" style="flex:1;">Qo'llash</button>
+    </div>
+  </aside>
+
+  <!-- Savat Tortmasi -->
+  <aside class="slide-drawer right" id="cartDrawer" aria-label="Xarid savati">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Xarid savati (<span id="cartDrawerTitleCount">0</span>)</h2>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Savatni yopish">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer" id="cartFooterContainer"></div>
+  </aside>
+
+  <!-- Sevimlilar Tortmasi -->
+  <aside class="slide-drawer right" id="favoritesDrawer" aria-label="Sevimli mahsulotlar">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Sevimlilar (<span id="favDrawerTitleCount">0</span>)</h2>
+      <button type="button" class="icon-btn" id="closeFavoritesBtn" aria-label="Sevimlilarni yopish">&times;</button>
+    </div>
+    <div class="drawer-body" id="favoritesItemsContainer"></div>
+  </aside>
+
+  <!-- To'liq Ekran Qidiruv Oynasi -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Mahsulotlar qidiruvi">
+    <div class="search-top-bar">
+      <div class="container">
+        <div class="search-input-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="globalSearchInput" placeholder="Model, kategoriya, kolleksiya yoki tur bo'yicha qidiring (masalan: Air Max, Dunk, Tech Fleece)..." autocomplete="off" />
+          <button type="button" class="btn btn-dark btn-sm" id="closeSearchBtn">Yopish (ESC)</button>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="padding-top:24px;padding-bottom:48px;" id="searchResultsArea"></div>
+  </div>
+
+  <!-- Mahsulot Tafsilotlari / Buyurtma Modal Oynasi -->
+  <div class="modal-dialog-wrap" id="modalWrapper" role="dialog" aria-modal="true" aria-label="Modal oyna">
+    <div class="modal-card" id="modalCard">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Oynani yopish">&times;</button>
+      <div id="modalContentBody"></div>
+    </div>
+  </div>
+
+  <!-- Bildirishnomalar (Toast) -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script>
+    /* ==========================================================================
+       VELOX SPORT JAVASCRIPT ARCHITECTURE (ES6+ MODULES IN SINGLE FILE)
+       1. Product database (52 distinct products)
+       2. Application state
+       3. Product renderer
+       4. Category manager
+       5. Filter engine
+       6. Search engine
+       7. Sorting engine
+       8. Product details controller
+       9. Cart manager
+       10. Favorites manager
+       11. Checkout controller
+       12. Modal controller
+       13. Navigation controller
+       14. Notification system
+       15. localStorage manager
+       16. Animation controller
+       ========================================================================== */
+    (() => {
+      'use strict';
+
+      /* ------------------------------------------------------------------------
+         15. LOCALSTORAGE MANAGER
+         ------------------------------------------------------------------------ */
+      const StorageManager = (() => {
+        const PREFIX = 'velox_sport_v1_';
+        const memoryFallback = new Map();
+
+        function read(key, fallbackValue) {
+          try {
+            const raw = window.localStorage.getItem(PREFIX + key);
+            if (raw === null) return fallbackValue;
+            return JSON.parse(raw);
+          } catch (_err) {
+            return memoryFallback.has(key) ? memoryFallback.get(key) : fallbackValue;
+          }
+        }
+
+        function write(key, value) {
+          try {
+            window.localStorage.setItem(PREFIX + key, JSON.stringify(value));
+          } catch (_err) {
+            memoryFallback.set(key, value);
+          }
+        }
+
+        return { read, write };
+      })();
+
+      /* ------------------------------------------------------------------------
+         14. NOTIFICATION SYSTEM
+         ------------------------------------------------------------------------ */
+      const NotificationSystem = (() => {
+        const container = document.getElementById('toastContainer');
+
+        function notify(message, type = 'info') {
+          if (!container) return;
+          const toast = document.createElement('div');
+          toast.className = 'toast-item';
+          toast.setAttribute('role', 'status');
+          if (type === 'error') {
+            toast.style.borderLeftColor = '#ff5252';
+          } else if (type === 'success') {
+            toast.style.borderLeftColor = '#4caf50';
+          }
+          toast.textContent = message;
+          container.appendChild(toast);
+
+          window.setTimeout(() => {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translateY(8px)';
+            toast.style.transition = 'opacity 220ms ease, transform 220ms ease';
+            window.setTimeout(() => toast.remove(), 240);
+          }, 3000);
+        }
+
+        return { notify };
+      })();
+
+      /* ------------------------------------------------------------------------
+         IMAGE FALLBACK GENERATOR (SVG data URI fallback without external error)
+         ------------------------------------------------------------------------ */
+      function buildFallbackSvgDataUrl(label, bgHex = '#111111') {
+        const safeLabel = String(label || 'VELOX SPORT').slice(0, 22).replace(/[<>&"]/g, '');
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><rect width="800" height="600" fill="${bgHex}"/><polygon points="90,410 420,170 500,170 210,410" fill="#e53935"/><text x="400" y="300" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="800" fill="#ffffff" text-anchor="middle">${safeLabel}</text><text x="400" y="345" font-family="Inter,Arial,sans-serif" font-size="18" fill="#cccccc" text-anchor="middle">VELOX SPORT KATALOGI</text></svg>`;
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      }
+
+      function applyImageFallback(imgEl, label) {
+        if (!imgEl || imgEl.dataset.fallbackApplied === 'true') return;
+        imgEl.dataset.fallbackApplied = 'true';
+        imgEl.src = buildFallbackSvgDataUrl(label);
+      }
+
+      /* ------------------------------------------------------------------------
+         1. PRODUCT DATABASE (52 DISTINCT ITEMS IN UZS)
+         ------------------------------------------------------------------------ */
+      const PHOTO_BANK = {
+        sneakerRed: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80',
+        sneakerWhite: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80',
+        sneakerRunner: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?auto=format&fit=crop&w=900&q=80',
+        sneakerStreet: 'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=900&q=80',
+        sneakerRetro: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=80',
+        sneakerSport: 'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=900&q=80',
+        sneakerCourt: 'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=900&q=80',
+        sneakerTrack: 'https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80',
+        hoodie: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80',
+        tshirt: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80',
+        jacket: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80',
+        pants: 'https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=900&q=80',
+        shorts: 'https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=900&q=80',
+        tracksuit: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80',
+        jersey: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80',
+        backpack: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80',
+        bag: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80',
+        socks: 'https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=900&q=80',
+        cap: 'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=80',
+        bottle: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=80',
+        gloves: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80'
+      };
+
+      const COLOR_MAP = {
+        Qora: '#111111',
+        Oq: '#f8f9fa',
+        Qizil: '#e53935',
+        Kok: '#1e88e5',
+        Kulrang: '#757575',
+        Yashil: '#2e7d32',
+        Sariq: '#fbc02d'
+      };
+
+      const SHOE_SIZES = ['38', '39', '40', '41', '42', '43', '44', '45'];
+      const CLOTHING_SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
+      const ACCESSORY_SIZES = ['Universal'];
+
+      function createCatalog() {
+        const specs = [
+          // --- 30 SNEAKERS ---
+          ["Nike Air Force 1 '07", "Krossovkalar", "Lifestyle kolleksiyasi", "Erkaklar", 1480000, 1750000, ["Oq", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerWhite, PHOTO_BANK.sneakerStreet, true, true, "Klassik past profilli charm krossovka, yumshoq amortizatsiya va kundalik chidamlilik."],
+          ["Nike Dunk Low", "Krossovkalar", "Lifestyle kolleksiyasi", "Ayollar", 1520000, 0, ["Qora", "Oq", "Kok"], SHOE_SIZES, PHOTO_BANK.sneakerStreet, PHOTO_BANK.sneakerWhite, true, true, "80-yillar basketbol uslubidagi mashhur past krossovka, qulay yoqa va tutqichli taglik."],
+          ["Nike Dunk High", "Krossovkalar", "Lifestyle kolleksiyasi", "Erkaklar", 1640000, 1900000, ["Qizil", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerRed, PHOTO_BANK.sneakerCourt, false, true, "To'piqni qo'llab-quvvatlovchi baland siluetli model, shahar ko'chalari uchun."],
+          ["Nike Air Max 90", "Krossovkalar", "Yugurish kolleksiyasi", "Erkaklar", 1790000, 2100000, ["Kulrang", "Qizil", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerRunner, PHOTO_BANK.sneakerRed, false, true, "Ko'rinadigan Air yostiqchasi va qatlamli ustki qismga ega ikonik yugurish silueti."],
+          ["Nike Air Max 95", "Krossovkalar", "Trenddagilar", "Erkaklar", 1980000, 0, ["Kulrang", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerSport, PHOTO_BANK.sneakerRunner, true, true, "Inson anatomiyasidan ilhomlangan to'lqinsimon panellar va kuchli amortizatsiya."],
+          ["Nike Air Max 97", "Krossovkalar", "Trenddagilar", "Ayollar", 2050000, 2350000, ["Oq", "Kulrang", "Qizil"], SHOE_SIZES, PHOTO_BANK.sneakerRetro, PHOTO_BANK.sneakerWhite, false, true, "Yuguruvchi to'lqinlaridan ilhomlangan silliq chiziqlar va uzun Air bloki."],
+          ["Nike Air Max DN", "Krossovkalar", "Yangi mahsulotlar", "Erkaklar", 2240000, 0, ["Qora", "Qizil"], SHOE_SIZES, PHOTO_BANK.sneakerRed, PHOTO_BANK.sneakerSport, true, true, "Ikki bosimli havo naychalari tizimi bilan har qadamda dinamik qaytish hissi."],
+          ["Nike Air Max Plus", "Krossovkalar", "Trenddagilar", "Erkaklar", 2120000, 2400000, ["Qora", "Kok", "Qizil"], SHOE_SIZES, PHOTO_BANK.sneakerSport, PHOTO_BANK.sneakerRed, true, true, "Tuned Air texnologiyasi va ifodali tashqi karkas bilan ajralib turuvchi model."],
+          ["Nike P-6000", "Krossovkalar", "Lifestyle kolleksiyasi", "Ayollar", 1450000, 0, ["Kulrang", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerRunner, PHOTO_BANK.sneakerWhite, true, false, "2000-yillar yugurish poyabzallaridan ilhomlangan nafas oluvchi to'rli model."],
+          ["Nike Vomero 5", "Krossovkalar", "Trenddagilar", "Ayollar", 1990000, 2250000, ["Oq", "Kulrang", "Sariq"], SHOE_SIZES, PHOTO_BANK.sneakerWhite, PHOTO_BANK.sneakerRunner, true, true, "Yumshoq ko'pikli amortizatsiya va ko'p qatlamli dizayn bilan kundalik qulaylik."],
+          ["Nike V2K Run", "Krossovkalar", "Yangi mahsulotlar", "Ayollar", 1580000, 0, ["Kulrang", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerRetro, PHOTO_BANK.sneakerWhite, true, true, "Retro yugurish estetikasini zamonaviy yengil ko'pik bilan uyg'unlashtirgan juftlik."],
+          ["Nike Shox", "Krossovkalar", "Cheklangan nashr", "Erkaklar", 2190000, 2500000, ["Qora", "Qizil"], SHOE_SIZES, PHOTO_BANK.sneakerRed, PHOTO_BANK.sneakerSport, false, true, "Mexanik ustunli amortizatsiya tizimi va jasur ko'cha uslubi."],
+          ["Nike Cortez", "Krossovkalar", "Lifestyle kolleksiyasi", "Ayollar", 1360000, 0, ["Oq", "Qizil", "Kok"], SHOE_SIZES, PHOTO_BANK.sneakerWhite, PHOTO_BANK.sneakerStreet, false, true, "Tarixiy past profilli krossovka, kengaytirilgan burun qismi bilan yanada qulay."],
+          ["Nike Blazer Mid", "Krossovkalar", "Lifestyle kolleksiyasi", "Erkaklar", 1490000, 1720000, ["Oq", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerCourt, PHOTO_BANK.sneakerWhite, false, false, "Vintaj basketbol an'analari va vulkanizatsiyalangan taglik konstruksiyasi."],
+          ["Nike Killshot", "Krossovkalar", "Lifestyle kolleksiyasi", "Erkaklar", 1390000, 0, ["Oq", "Yashil", "Kulrang"], SHOE_SIZES, PHOTO_BANK.sneakerStreet, PHOTO_BANK.sneakerWhite, false, true, "Zamshe va charm uyg'unligidagi ixcham kundalik poyabzal."],
+          ["Nike Pegasus", "Yugurish poyabzallari", "Yugurish kolleksiyasi", "Erkaklar", 1840000, 0, ["Kok", "Qora", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerRunner, PHOTO_BANK.sneakerTrack, true, true, "Har kunlik yugurish mashg'ulotlari uchun muvozanatli amortizatsiya va ishonchli tutash."],
+          ["Nike Structure", "Yugurish poyabzallari", "Yugurish kolleksiyasi", "Ayollar", 1760000, 2020000, ["Kulrang", "Kok"], SHOE_SIZES, PHOTO_BANK.sneakerTrack, PHOTO_BANK.sneakerRunner, false, false, "Barqarorlikni oshiruvchi tayanch tizimi bilan uzoq masofali yugurish uchun."],
+          ["Nike Invincible", "Yugurish poyabzallari", "Yugurish kolleksiyasi", "Ayollar", 2290000, 0, ["Oq", "Qizil"], SHOE_SIZES, PHOTO_BANK.sneakerRunner, PHOTO_BANK.sneakerWhite, true, true, "Maksimal yumshoqlikdagi ko'pik qatlami zarbani samarali yutadi."],
+          ["Nike Vaporfly", "Yugurish poyabzallari", "Yugurish kolleksiyasi", "Erkaklar", 2890000, 3200000, ["Qizil", "Sariq", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerRed, PHOTO_BANK.sneakerTrack, true, true, "Tezlik poygalari va rekord natijalar uchun yaratilgan yengil yugurish modeli."],
+          ["Nike Alphafly", "Yugurish poyabzallari", "Cheklangan nashr", "Erkaklar", 3250000, 0, ["Sariq", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerTrack, PHOTO_BANK.sneakerRed, true, true, "Marafon masofalariga mo'ljallangan yuqori energiya qaytaruvchi poyabzal."],
+          ["Nike Metcon", "Krossovkalar", "Yugurish kolleksiyasi", "Erkaklar", 1920000, 2180000, ["Qora", "Kulrang"], SHOE_SIZES, PHOTO_BANK.sneakerSport, PHOTO_BANK.sneakerCourt, false, true, "Og'ir atletika va kross-trening mashg'ulotlari uchun mustahkam platforma."],
+          ["Nike Free Metcon", "Krossovkalar", "Yugurish kolleksiyasi", "Ayollar", 1740000, 0, ["Oq", "Kulrang", "Qizil"], SHOE_SIZES, PHOTO_BANK.sneakerRunner, PHOTO_BANK.sneakerWhite, true, false, "Eguluvchan old qism va barqaror tovon bilan zal mashg'ulotlariga mos."],
+          ["Nike LeBron", "Krossovkalar", "Basketbol kolleksiyasi", "Erkaklar", 2380000, 2690000, ["Qora", "Qizil", "Sariq"], SHOE_SIZES, PHOTO_BANK.sneakerCourt, PHOTO_BANK.sneakerRed, true, true, "Maydonchadagi keskin harakatlar uchun kuchli amortizatsiya va yon tayanch."],
+          ["Nike KD", "Krossovkalar", "Basketbol kolleksiyasi", "Erkaklar", 2150000, 0, ["Qora", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerCourt, PHOTO_BANK.sneakerSport, false, true, "Tezkor o'tishlar va aniq sakrashlar uchun yengil basketbol krossovkasi."],
+          ["Nike Ja", "Krossovkalar", "Basketbol kolleksiyasi", "Bolalar", 1590000, 1820000, ["Kok", "Sariq", "Oq"], SHOE_SIZES, PHOTO_BANK.sneakerSport, PHOTO_BANK.sneakerCourt, true, true, "Dinamik o'yin uslubi uchun yaratilgan qulay basketbol modeli."],
+          ["Nike Giannis", "Krossovkalar", "Basketbol kolleksiyasi", "Erkaklar", 1890000, 0, ["Yashil", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerCourt, PHOTO_BANK.sneakerSport, false, false, "Ko'p yo'nalishli harakatlarda mustahkam tutash beruvchi taglik naqshi."],
+          ["Nike Sabrina", "Krossovkalar", "Basketbol kolleksiyasi", "Ayollar", 1850000, 2100000, ["Oq", "Kok"], SHOE_SIZES, PHOTO_BANK.sneakerWhite, PHOTO_BANK.sneakerCourt, true, true, "Tezlik va nazoratni qadrlaydigan o'yinchilar uchun yengil siluet."],
+          ["Nike Tiempo", "Futbol mahsulotlari", "Futbol kolleksiyasi", "Erkaklar", 1690000, 0, ["Oq", "Qora", "Yashil"], SHOE_SIZES, PHOTO_BANK.sneakerStreet, PHOTO_BANK.jersey, false, true, "To'pni aniq his qilish va nazorat qilish uchun yaratilgan futbol butsasi."],
+          ["Nike Mercurial", "Futbol mahsulotlari", "Futbol kolleksiyasi", "Erkaklar", 1940000, 2220000, ["Qizil", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerRed, PHOTO_BANK.jersey, true, true, "Portlovchi tezlanish va yengil konstruksiyali futbol poyabzali."],
+          ["Nike Phantom", "Futbol mahsulotlari", "Futbol kolleksiyasi", "Bolalar", 1320000, 0, ["Kok", "Qora"], SHOE_SIZES, PHOTO_BANK.sneakerSport, PHOTO_BANK.jersey, true, false, "Maydonda aniq zarbalar va erkin harakat uchun qulay model."],
+
+          // --- 10 CLOTHING ---
+          ["Nike Tech Fleece Hoodie", "Sport kiyimlari", "Trenddagilar", "Erkaklar", 1680000, 1950000, ["Kulrang", "Qora"], CLOTHING_SIZES, PHOTO_BANK.hoodie, PHOTO_BANK.tracksuit, true, true, "Yengil va issiq flis matodan tikilgan zamonaviy kapyushonli sviter."],
+          ["Nike Sportswear T-Shirt", "Kundalik kiyimlar", "Lifestyle kolleksiyasi", "Erkaklar", 420000, 0, ["Oq", "Qora", "Kulrang"], CLOTHING_SIZES, PHOTO_BANK.tshirt, PHOTO_BANK.hoodie, false, true, "Yumshoq paxta matodan tayyorlangan kundalik futbolka."],
+          ["Nike Dri-FIT T-Shirt", "Sport kiyimlari", "Yugurish kolleksiyasi", "Ayollar", 460000, 540000, ["Qora", "Kok", "Oq"], CLOTHING_SIZES, PHOTO_BANK.tshirt, PHOTO_BANK.tracksuit, true, true, "Namlikni tez bug'lantiruvchi texnologiyali mashg'ulot futbolkasi."],
+          ["Nike Club Fleece Hoodie", "Kundalik kiyimlar", "Lifestyle kolleksiyasi", "Ayollar", 890000, 0, ["Kulrang", "Qora", "Qizil"], CLOTHING_SIZES, PHOTO_BANK.hoodie, PHOTO_BANK.tshirt, false, true, "Qulay va yumshoq ichki qoplamali kundalik xudi."],
+          ["Nike Windrunner Jacket", "Sport kiyimlari", "Yugurish kolleksiyasi", "Erkaklar", 1350000, 1580000, ["Qora", "Qizil", "Kok"], CLOTHING_SIZES, PHOTO_BANK.jacket, PHOTO_BANK.hoodie, true, true, "Shamol va yengil yomg'irdan himoyalovchi klassik sport kurtkasi."],
+          ["Nike Training Pants", "Sport kiyimlari", "Yugurish kolleksiyasi", "Erkaklar", 780000, 0, ["Qora", "Kulrang"], CLOTHING_SIZES, PHOTO_BANK.pants, PHOTO_BANK.tracksuit, false, true, "Mashg'ulotlar va harakat erkinligi uchun moslashtirilgan sport shimi."],
+          ["Nike Sportswear Shorts", "Kundalik kiyimlar", "Lifestyle kolleksiyasi", "Bolalar", 390000, 470000, ["Kok", "Qora", "Sariq"], CLOTHING_SIZES, PHOTO_BANK.shorts, PHOTO_BANK.tshirt, true, false, "Faol bolalar uchun yengil va nafas oluvchi shortik."],
+          ["Nike Tracksuit", "Sport kiyimlari", "Trenddagilar", "Ayollar", 1540000, 0, ["Qora", "Kulrang"], CLOTHING_SIZES, PHOTO_BANK.tracksuit, PHOTO_BANK.hoodie, true, true, "Kurtka va shimdan iborat uyg'un sport kostyumi."],
+          ["Nike Running Jacket", "Yugurish poyabzallari", "Yugurish kolleksiyasi", "Ayollar", 1220000, 1450000, ["Kok", "Oq"], CLOTHING_SIZES, PHOTO_BANK.jacket, PHOTO_BANK.tracksuit, false, false, "Yugurish paytida qulaylik va shamoldan himoya beruvchi kurtka."],
+          ["Nike Football Jersey", "Futbol mahsulotlari", "Futbol kolleksiyasi", "Bolalar", 520000, 0, ["Qizil", "Oq", "Kok"], CLOTHING_SIZES, PHOTO_BANK.jersey, PHOTO_BANK.shorts, true, true, "Futbol ishqibozlari va mashg'ulotlar uchun nafas oluvchi futbolka."],
+
+          // --- 12 ACCESSORIES ---
+          ["Nike Sports Backpack", "Aksessuarlar", "Lifestyle kolleksiyasi", "Erkaklar", 690000, 810000, ["Qora", "Kulrang"], ACCESSORY_SIZES, PHOTO_BANK.backpack, PHOTO_BANK.bag, false, true, "Kundalik o'qish, ish va zal anjomlari uchun ko'p bo'limli ryukzak."],
+          ["Nike Training Bag", "Aksessuarlar", "Yugurish kolleksiyasi", "Erkaklar", 740000, 0, ["Qora", "Qizil"], ACCESSORY_SIZES, PHOTO_BANK.bag, PHOTO_BANK.backpack, true, true, "Sport kiyimlari va poyabzalini alohida saqlash mumkin bo'lgan sumka."],
+          ["Nike Socks", "Aksessuarlar", "Lifestyle kolleksiyasi", "Erkaklar", 165000, 210000, ["Oq", "Qora", "Kulrang"], ["38-41", "42-45"], PHOTO_BANK.socks, PHOTO_BANK.sneakerWhite, false, true, "To'piq va taglik qismi mustahkamlangan qulay sport paypoqlari (3 juftlik to'plam)."],
+          ["Nike Caps", "Aksessuarlar", "Lifestyle kolleksiyasi", "Ayollar", 340000, 0, ["Qora", "Oq", "Kok"], ACCESSORY_SIZES, PHOTO_BANK.cap, PHOTO_BANK.tshirt, true, true, "Quyoshdan himoyalovchi va kundalik obrazni to'ldiruvchi kepka."],
+          ["Nike Gym Bag", "Aksessuarlar", "Yugurish kolleksiyasi", "Ayollar", 580000, 670000, ["Kulrang", "Qizil"], ACCESSORY_SIZES, PHOTO_BANK.bag, PHOTO_BANK.backpack, false, false, "Fitnes zali uchun ixcham va yengil sport sumkasi."],
+          ["Nike Water Bottle", "Aksessuarlar", "Yugurish kolleksiyasi", "Bolalar", 210000, 0, ["Kok", "Qora", "Oq"], ACCESSORY_SIZES, PHOTO_BANK.bottle, PHOTO_BANK.backpack, true, true, "Mashg'ulot davomida suv ichish uchun qulay oqmaydigan idish."],
+          ["Nike Sports Gloves", "Aksessuarlar", "Yugurish kolleksiyasi", "Erkaklar", 310000, 380000, ["Qora", "Kulrang"], ["S", "M", "L", "XL"], PHOTO_BANK.gloves, PHOTO_BANK.bag, false, false, "Trenajyor va sovuq ob-havodagi mashg'ulotlar uchun qo'lqop."],
+          ["Nike Training Accessories", "Aksessuarlar", "Yugurish kolleksiyasi", "Ayollar", 260000, 0, ["Qora", "Yashil"], ACCESSORY_SIZES, PHOTO_BANK.gloves, PHOTO_BANK.bottle, true, false, "Chidamlilik va cho'zilish mashqlari uchun qo'shimcha sport anjomi."],
+          ["Nike Crew Training Socks", "Aksessuarlar", "Yugurish kolleksiyasi", "Bolalar", 145000, 0, ["Oq", "Sariq"], ["35-38", "38-41"], PHOTO_BANK.socks, PHOTO_BANK.shorts, false, true, "Bolalar sport mashg'ulotlari uchun yumshoq paypoqlar to'plami."],
+          ["Nike Heritage Cap", "Aksessuarlar", "Trenddagilar", "Erkaklar", 360000, 420000, ["Kulrang", "Qora"], ACCESSORY_SIZES, PHOTO_BANK.cap, PHOTO_BANK.jacket, true, false, "Klassik chiziqli kundalik kepka."],
+          ["Nike Hydration Bottle Pro", "Aksessuarlar", "Basketbol kolleksiyasi", "Erkaklar", 245000, 0, ["Qora", "Qizil"], ACCESSORY_SIZES, PHOTO_BANK.bottle, PHOTO_BANK.bag, false, true, "O'yin va mashg'ulot vaqtida tezkor foydalanish uchun sport shishasi."],
+          ["Nike Everyday Cushion Pack", "Aksessuarlar", "Cheklangan nashr", "Ayollar", 195000, 240000, ["Oq", "Qora"], ["36-40", "41-44"], PHOTO_BANK.socks, PHOTO_BANK.sneakerRunner, true, true, "Kundalik yurish va yugurish uchun amortizatsiyali paypoqlar."]
+        ];
+
+        return specs.map((item, idx) => {
+          const [name, category, collection, gender, price, prevPrice, colors, sizes, image, altImage, isNew, isPopular, description] = item;
+          const discountPercent = prevPrice && prevPrice > price ? Math.round(((prevPrice - price) / prevPrice) * 100) : 0;
+          const inStock = idx % 9 !== 7; // 51 of 52 in stock, 1 clearly marked out-of-stock sample
+          return {
+            id: `VLX-${1001 + idx}`,
+            name,
+            category,
+            collection,
+            gender,
+            price,
+            prevPrice: prevPrice || null,
+            discountPercent,
+            colors,
+            sizes,
+            isShoe: sizes === SHOE_SIZES,
+            image,
+            altImage,
+            isNew,
+            isPopular,
+            inStock,
+            description,
+            isSampleData: true
+          };
+        });
+      }
+
+      const PRODUCTS = createCatalog();
+
+      const CATEGORIES_DATA = [
+        // Erkaklar (5)
+        { id: 'cat-m-shoes', group: 'ERKAKLAR', filterCategory: 'Krossovkalar', filterGender: 'Erkaklar', title: 'Erkaklar krossovkalari', desc: 'Kundalik va ko\'cha uslubidagi mashhur modellar.', image: PHOTO_BANK.sneakerWhite },
+        { id: 'cat-m-football', group: 'ERKAKLAR', filterCategory: 'Futbol mahsulotlari', filterGender: 'Erkaklar', title: 'Futbol mahsulotlari', desc: 'Maydon uchun tezlik va aniqlik beruvchi poyabzallar.', image: PHOTO_BANK.sneakerRed },
+        { id: 'cat-m-run', group: 'ERKAKLAR', filterCategory: 'Yugurish poyabzallari', filterGender: 'Erkaklar', title: 'Yugurish poyabzallari', desc: 'Masofa va tezlikka yo\'naltirilgan amortizatsiya.', image: PHOTO_BANK.sneakerRunner },
+        { id: 'cat-m-sportswear', group: 'ERKAKLAR', filterCategory: 'Sport kiyimlari', filterGender: 'Erkaklar', title: 'Sport kiyimlari', desc: 'Xudi, kurtka va mashg\'ulot shimlarining tanlovi.', image: PHOTO_BANK.hoodie },
+        { id: 'cat-m-casual', group: 'ERKAKLAR', filterCategory: 'Kundalik kiyimlar', filterGender: 'Erkaklar', title: 'Kundalik kiyimlar', desc: 'Har kungi qulay futbolka va klassik ko\'rinishlar.', image: PHOTO_BANK.tshirt },
+
+        // Ayollar (4)
+        { id: 'cat-w-shoes', group: 'AYOLLAR', filterCategory: 'Krossovkalar', filterGender: 'Ayollar', title: 'Ayollar krossovkalari', desc: 'Zamonaviy siluetlar va yengil qadamlar.', image: PHOTO_BANK.sneakerStreet },
+        { id: 'cat-w-run', group: 'AYOLLAR', filterCategory: 'Yugurish poyabzallari', filterGender: 'Ayollar', title: 'Yugurish poyabzallari', desc: 'Yumshoq qadam va barqarorlik bilan yuguring.', image: PHOTO_BANK.sneakerRetro },
+        { id: 'cat-w-sportswear', group: 'AYOLLAR', filterCategory: 'Sport kiyimlari', filterGender: 'Ayollar', title: 'Sport kiyimlari', desc: 'Faol mashg\'ulotlar uchun nafas oluvchi liboslar.', image: PHOTO_BANK.tracksuit },
+        { id: 'cat-w-lifestyle', group: 'AYOLLAR', filterCategory: 'Kundalik kiyimlar', filterGender: 'Ayollar', title: 'Lifestyle kolleksiyasi', desc: 'Shahar muhitiga mos nafis va qulay kiyimlar.', image: PHOTO_BANK.jacket },
+
+        // Bolalar (3)
+        { id: 'cat-k-shoes', group: 'BOLALAR', filterCategory: 'Krossovkalar', filterGender: 'Bolalar', title: 'Bolalar krossovkalari', desc: 'O\'yin va harakatga boy kunlar uchun chidamli juftliklar.', image: PHOTO_BANK.sneakerSport },
+        { id: 'cat-k-clothes', group: 'BOLALAR', filterCategory: 'Kundalik kiyimlar', filterGender: 'Bolalar', title: 'Bolalar kiyimlari', desc: 'Yengil shortik, futbolka va liboslar.', image: PHOTO_BANK.shorts },
+        { id: 'cat-k-acc', group: 'BOLALAR', filterCategory: 'Aksessuarlar', filterGender: 'Bolalar', title: 'Sport aksessuarlari', desc: 'Suv idishlari, paypoqlar va mashg\'ulot anjomlari.', image: PHOTO_BANK.bottle },
+
+        // Sport / Boshqa (5)
+        { id: 'cat-s-bball', group: 'SPORT', filterCollection: 'Basketbol kolleksiyasi', title: 'Basketbol', desc: 'Maydonchadagi tezkor harakatlar uchun modellar.', image: PHOTO_BANK.sneakerCourt },
+        { id: 'cat-s-fball', group: 'SPORT', filterCollection: 'Futbol kolleksiyasi', title: 'Futbol', desc: 'Butsalar va futbol formalari kolleksiyasi.', image: PHOTO_BANK.jersey },
+        { id: 'cat-s-run', group: 'SPORT', filterCollection: 'Yugurish kolleksiyasi', title: 'Yugurish', desc: 'Yengil poyabzal va yugurish kiyimlari.', image: PHOTO_BANK.sneakerTrack },
+        { id: 'cat-s-train', group: 'SPORT', filterCategory: 'Sport kiyimlari', title: 'Mashg\'ulot', desc: 'Zal va funksional mashqlar uchun kiyimlar.', image: PHOTO_BANK.pants },
+        { id: 'cat-s-acc', group: 'SPORT', filterCategory: 'Aksessuarlar', title: 'Aksessuarlar', desc: 'Ryukzak, sumka, kepka va paypoqlar.', image: PHOTO_BANK.backpack }
+      ];
+
+      const EDITORIAL_STORIES = [
+        { title: 'Harakat — bu hayot', text: 'Har bir qadam yangi energiya manbai. Shahar ko\'chalaridan sport maydonchasigacha faol harakatda bo\'ling.', image: PHOTO_BANK.sneakerRed, collection: 'Trenddagilar' },
+        { title: 'Har bir qadamda kuch', text: 'Mustahkam tayanch va muvozanatli amortizatsiya kundalik yuklamalarni yengillashtiradi.', image: PHOTO_BANK.sneakerCourt, collection: 'Basketbol kolleksiyasi' },
+        { title: 'Yangi avlod yugurish texnologiyasi', text: 'Yengil ko\'pik va havo o\'tkazuvchi tuzilma yugurish sur\'atini saqlashga yordam beradi.', image: PHOTO_BANK.sneakerRunner, collection: 'Yugurish kolleksiyasi' },
+        { title: "O'z uslubingni yarat", text: 'Klassik siluetlar va zamonaviy ranglar orqali o\'zingizga xos ko\'rinishni shakllantiring.', image: PHOTO_BANK.sneakerWhite, collection: 'Lifestyle kolleksiyasi' },
+        { title: 'Sport chegaralarni tan olmaydi', text: 'Mashg\'ulot va harakat istagi barcha yosh va darajadagi sportchilar uchun ochiq.', image: PHOTO_BANK.hoodie, collection: 'Yangi mahsulotlar' }
+      ];
+
+      const COLLECTIONS_LIST = [
+        'Barchasi',
+        'Yangi mahsulotlar',
+        'Eng ko\'p sotilganlar',
+        'Trenddagilar',
+        'Yugurish kolleksiyasi',
+        'Basketbol kolleksiyasi',
+        'Lifestyle kolleksiyasi',
+        'Futbol kolleksiyasi',
+        'Cheklangan nashr',
+        'Chegirmalar'
+      ];
+
+      const WHY_SHOP_ITEMS = [
+        { num: '01', title: 'Original mahsulotlar', desc: 'Katalogdagi har bir model batafsil tavsif, o\'lcham va rang variantlari bilan taqdim etiladi.' },
+        { num: '02', title: 'Qulay xarid', desc: 'Tezkor filtrlar, qidiruv, savat va ko\'p bosqichli namunaviy buyurtma jarayoni.' },
+        { num: '03', title: 'Tezkor yetkazib berish', desc: "500 000 so'mdan yuqori namunaviy buyurtmalarga bepul yetkazib berish hisoblanadi." },
+        { num: '04', title: 'Oson qaytarish', desc: 'O\'lcham yoki model mos kelmasa, qulay qaytarish tartibi haqida ma\'lumot beriladi.' },
+        { num: '05', title: "Mijozlarni qo'llab-quvvatlash", desc: "Savollaringizga javob berish va o'lcham tanlashda ko'maklashish uchun yordam bo'limi." }
+      ];
+
+      const FAQ_ITEMS = [
+        { q: "Saytdagi narxlar qaysi valyutada ko'rsatilgan?", a: "Barcha mahsulot narxlari O'zbek so'mida (UZS) ko'rsatilgan. Bu sahifa namunaviy onlayn katalog bo'lib, haqiqiy moliyaviy tranzaksiyalar o'tkazilmaydi." },
+        { q: "Krossovka o'lchamini qanday tanlash mumkin?", a: "Mahsulot tafsilotlari oynasida 38 dan 45 gacha o'lchamlar mavjud. Krossovkani savatga qo'shishdan avval o'zingizga mos o'lchamni tanlashingiz lozim." },
+        { q: "Yetkazib berish narxi qanday hisoblanadi?", a: "Savatdagi yakuniy summa 500 000 so'mdan oshsa, namunaviy yetkazib berish 0 so'm etib hisoblanadi; undan kam bo'lsa 35 000 so'm qo'shiladi." },
+        { q: "Buyurtma rasmiylashtirish haqiqiymi?", a: "Yo'q, buyurtma oynasi mijoz interfeysi va forma validatsiyasini ko'rsatish uchun yaratilgan frontend namoyishidir." }
+      ];
+
+      const SAMPLE_REVIEWS = [
+        { author: 'Jasurbek T.', city: 'Toshkent', text: "Air Force 1 '07 kartochkasidagi o'lcham va rang tanlovi juda qulay ko'rsatilgan. Filtrlar tez ishlaydi." },
+        { author: 'Madina K.', city: 'Samarqand', text: "Yugurish kolleksiyasidagi modellarni solishtirish va savatga qo'shish jarayoni sodda hamda tushunarli." },
+        { author: 'Azizbek R.', city: 'Andijon', text: "Qidiruv oynasida model nomini yozish bilanoq natijalar darhol chiqadi, mobil ko'rinishi ham tartibli." }
+      ];
+
+      const PROMO_MESSAGES = [
+        "Yangi kolleksiya sotuvda!",
+        "500 000 so'mdan yuqori buyurtmalarga bepul yetkazib berish.",
+        "Yangi mavsum. Yangi imkoniyatlar."
+      ];
+
+      /* ------------------------------------------------------------------------
+         2. APPLICATION STATE
+         ------------------------------------------------------------------------ */
+      const MAX_PRICE_LIMIT = Math.max(...PRODUCTS.map((p) => p.price));
+
+      const AppState = {
+        products: PRODUCTS,
+        cart: StorageManager.read('cart', []),
+        favorites: StorageManager.read('favorites', []),
+        recentSearches: StorageManager.read('recent_searches', ['Air Force 1', 'Dunk Low', 'Tech Fleece', 'Pegasus']),
+        activeCategoryGroup: 'ERKAKLAR',
+        activeCollectionTab: 'Barchasi',
+        promoIndex: StorageManager.read('promo_idx', 0),
+        sortBy: 'featured',
+        filters: {
+          categories: [],
+          genders: [],
+          maxPrice: MAX_PRICE_LIMIT,
+          sizes: [],
+          colors: [],
+          collections: [],
+          onlyDiscount: false,
+          onlyInStock: false,
+          onlyNew: false
+        }
+      };
+
+      function formatUZS(amount) {
+        const num = Number(amount) || 0;
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + " so'm";
+      }
+
+      /* ------------------------------------------------------------------------
+         5, 6, 7. FILTER, SEARCH & SORTING ENGINE
+         ------------------------------------------------------------------------ */
+      function getFilteredAndSortedProducts() {
+        const { categories, genders, maxPrice, sizes, colors, collections, onlyDiscount, onlyInStock, onlyNew } = AppState.filters;
+
+        let list = AppState.products.filter((item) => {
+          if (categories.length > 0 && !categories.includes(item.category)) return false;
+          if (genders.length > 0 && !genders.includes(item.gender)) return false;
+          if (item.price > maxPrice) return false;
+          if (sizes.length > 0 && !item.sizes.some((sz) => sizes.includes(sz))) return false;
+          if (colors.length > 0 && !item.colors.some((cl) => colors.includes(cl))) return false;
+          if (collections.length > 0 && !collections.includes(item.collection)) return false;
+          if (onlyDiscount && item.discountPercent <= 0) return false;
+          if (onlyInStock && !item.inStock) return false;
+          if (onlyNew && !item.isNew) return false;
+          return true;
+        });
+
+        switch (AppState.sortBy) {
+          case 'newest':
+            list = [...list].sort((a, b) => Number(b.isNew) - Number(a.isNew));
+            break;
+          case 'price-asc':
+            list = [...list].sort((a, b) => a.price - b.price);
+            break;
+          case 'price-desc':
+            list = [...list].sort((a, b) => b.price - a.price);
+            break;
+          case 'popular':
+            list = [...list].sort((a, b) => Number(b.isPopular) - Number(a.isPopular));
+            break;
+          case 'discount':
+            list = [...list].sort((a, b) => b.discountPercent - a.discountPercent);
+            break;
+          default:
+            break;
+        }
+
+        return list;
+      }
+
+      function searchCatalog(queryStr) {
+        const q = (queryStr || '').trim().toLowerCase();
+        if (!q) return AppState.products.slice(0, 8);
+        return AppState.products.filter((p) => {
+          const hay = `${p.name} ${p.category} ${p.collection} ${p.gender} ${p.description} ${p.colors.join(' ')}`.toLowerCase();
+          return hay.includes(q);
+        });
+      }
+
+      /* ------------------------------------------------------------------------
+         3. PRODUCT RENDERER
+         ------------------------------------------------------------------------ */
+      const ProductRenderer = (() => {
+        function renderProductCard(product, isCompact = false) {
+          const isFav = AppState.favorites.includes(product.id);
+          const card = document.createElement('article');
+          card.className = 'product-card';
+
+          const badgesHtml = `
+            <div class="product-badges">
+              ${product.isNew ? '<span class="badge-tag badge-new">Yangi</span>' : ''}
+              ${product.discountPercent > 0 ? `<span class="badge-tag badge-sale">-${product.discountPercent}%</span>` : ''}
+              ${product.isPopular && !product.isNew ? '<span class="badge-tag badge-popular">Mashhur</span>' : ''}
+            </div>
+          `;
+
+          card.innerHTML = `
+            <div class="product-media-box" data-open-detail="${product.id}">
+              ${badgesHtml}
+              <button type="button" class="product-fav-btn ${isFav ? 'active' : ''}" data-toggle-fav="${product.id}" aria-label="${product.name} sevimlilarga qo'shish" aria-pressed="${isFav}">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+              <img src="${product.image}" alt="${product.name}" loading="lazy" />
+              ${!isCompact ? `
+                <div class="product-quick-actions">
+                  <button type="button" class="btn btn-light btn-sm" style="flex:1;" data-open-detail="${product.id}">Tezkor ko'rish</button>
+                </div>
+              ` : ''}
+            </div>
+            <div class="product-body">
+              <div class="product-meta-line">
+                <span>${product.category}</span>
+                <span>${product.gender}</span>
+              </div>
+              <h3 class="product-title" data-open-detail="${product.id}">${product.name}</h3>
+              <p class="product-collection">${product.collection} &bull; ${product.inStock ? 'Mavjud (namuna)' : 'Tugagan (namuna)'}</p>
+              <div class="product-price-row">
+                <span class="product-price">${formatUZS(product.price)}</span>
+                ${product.prevPrice ? `<span class="product-prev-price">${formatUZS(product.prevPrice)}</span>` : ''}
+              </div>
+            </div>
+            <div class="product-card-footer">
+              <button type="button" class="btn btn-dark btn-sm" style="width:100%;" data-quick-add="${product.id}">Savatga qo'shish</button>
+            </div>
+          `;
+
+          const imgEl = card.querySelector('img');
+          imgEl.addEventListener('error', () => applyImageFallback(imgEl, product.name));
+
+          card.querySelectorAll('[data-open-detail]').forEach((el) => {
+            el.addEventListener('click', (e) => {
+              e.stopPropagation();
+              ProductDetailsController.open(product.id);
+            });
+          });
+
+          card.querySelector('[data-toggle-fav]').addEventListener('click', (e) => {
+            e.stopPropagation();
+            FavoritesManager.toggle(product.id);
+          });
+
+          card.querySelector('[data-quick-add]').addEventListener('click', (e) => {
+            e.stopPropagation();
+            const defaultSize = product.isShoe ? null : product.sizes[0];
+            if (product.isShoe) {
+              ProductDetailsController.open(product.id);
+              NotificationSystem.notify("Krossovka uchun avval o'lchamni tanlang.", 'info');
+              return;
+            }
+            CartManager.addItem(product.id, defaultSize, product.colors[0], 1);
+          });
+
+          return card;
+        }
+
+        function renderCatalog() {
+          const grid = document.getElementById('productGrid');
+          const countLabel = document.getElementById('matchingCountLabel');
+          if (!grid) return;
+
+          const items = getFilteredAndSortedProducts();
+          if (countLabel) {
+            countLabel.textContent = `${items.length} ta mahsulot topildi (jami ${AppState.products.length} ta)`;
+          }
+
+          grid.innerHTML = '';
+          if (items.length === 0) {
+            grid.innerHTML = `
+              <div style="grid-column:1/-1;background:var(--bg-surface);padding:36px;border-radius:var(--radius-md);text-align:center;">
+                <h3 style="margin:0 0 8px;">Mos mahsulot topilmadi</h3>
+                <p style="margin:0 0 16px;color:var(--text-secondary);">Filtr parametrlarini kengaytiring yoki tozalang.</p>
+                <button type="button" class="btn btn-dark btn-sm" id="emptyResetFiltersBtn">Filtrlarni tozalash</button>
+              </div>
+            `;
+            const resetBtn = document.getElementById('emptyResetFiltersBtn');
+            if (resetBtn) {
+              resetBtn.addEventListener('click', FilterEngine.clearAll);
+            }
+            return;
+          }
+
+          const fragment = document.createDocumentFragment();
+          items.forEach((p) => fragment.appendChild(renderProductCard(p, false)));
+          grid.appendChild(fragment);
+        }
+
+        return { renderProductCard, renderCatalog };
+      })();
+
+      /* ------------------------------------------------------------------------
+         4. CATEGORY MANAGER & EDITORIAL SECTIONS
+         ------------------------------------------------------------------------ */
+      const CategoryManager = (() => {
+        function renderCategories() {
+          const grid = document.getElementById('categoryCardsGrid');
+          if (!grid) return;
+          const group = AppState.activeCategoryGroup;
+          const list = group === 'BARCHASI'
+            ? CATEGORIES_DATA
+            : CATEGORIES_DATA.filter((c) => c.group === group);
+
+          grid.innerHTML = '';
+          list.forEach((cat) => {
+            const card = document.createElement('article');
+            card.className = 'category-card';
+            card.tabIndex = 0;
+            card.setAttribute('role', 'button');
+            card.innerHTML = `
+              <img src="${cat.image}" alt="${cat.title}" loading="lazy" />
+              <div class="category-card-overlay">
+                <div class="category-card-tag">${cat.group}</div>
+                <h3 class="category-card-title">${cat.title}</h3>
+                <p class="category-card-desc">${cat.desc}</p>
+                <span class="category-card-cta">Ko'rish &rarr;</span>
+              </div>
+            `;
+            const img = card.querySelector('img');
+            img.addEventListener('error', () => applyImageFallback(img, cat.title));
+
+            const activate = () => {
+              FilterEngine.clearAll(false);
+              if (cat.filterGender) AppState.filters.genders = [cat.filterGender];
+              if (cat.filterCategory) AppState.filters.categories = [cat.filterCategory];
+              if (cat.filterCollection) AppState.filters.collections = [cat.filterCollection];
+              FilterEngine.syncAndRender();
+              document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+              NotificationSystem.notify(`${cat.title} bo'limi ko'rsatilmoqda.`);
+            };
+
+            card.addEventListener('click', activate);
+            card.addEventListener('keydown', (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                activate();
+              }
+            });
+            grid.appendChild(card);
+          });
+        }
+
+        function renderEditorial() {
+          const grid = document.getElementById('editorialCardsGrid');
+          if (!grid) return;
+          grid.innerHTML = '';
+          EDITORIAL_STORIES.forEach((story) => {
+            const card = document.createElement('article');
+            card.className = 'editorial-card';
+            card.innerHTML = `
+              <div class="editorial-card-media">
+                <img src="${story.image}" alt="${story.title}" loading="lazy" />
+              </div>
+              <div class="editorial-card-body">
+                <div>
+                  <h3 class="editorial-card-title">${story.title}</h3>
+                  <p class="editorial-card-text">${story.text}</p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-outline btn-sm">Kolleksiyani ochish</button>
+                </div>
+              </div>
+            `;
+            const img = card.querySelector('img');
+            img.addEventListener('error', () => applyImageFallback(img, story.title));
+            card.querySelector('button').addEventListener('click', () => {
+              FilterEngine.clearAll(false);
+              AppState.filters.collections = [story.collection];
+              FilterEngine.syncAndRender();
+              document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+            });
+            grid.appendChild(card);
+          });
+        }
+
+        function renderCollectionTabs() {
+          const bar = document.getElementById('collectionTabsBar');
+          if (!bar) return;
+          bar.innerHTML = '';
+          COLLECTIONS_LIST.forEach((colName) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `tab-pill ${AppState.activeCollectionTab === colName ? 'active' : ''}`;
+            btn.textContent = colName;
+            btn.addEventListener('click', () => {
+              AppState.activeCollectionTab = colName;
+              FilterEngine.clearAll(false);
+              if (colName === 'Chegirmalar') {
+                AppState.filters.onlyDiscount = true;
+              } else if (colName === 'Yangi mahsulotlar') {
+                AppState.filters.onlyNew = true;
+              } else if (colName === "Eng ko'p sotilganlar") {
+                AppState.sortBy = 'popular';
+              } else if (colName !== 'Barchasi') {
+                AppState.filters.collections = [colName];
+              }
+              renderCollectionTabs();
+              FilterEngine.syncAndRender();
+              if (colName !== 'Barchasi') {
+                document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+              }
+            });
+            bar.appendChild(btn);
+          });
+        }
+
+        return { renderCategories, renderEditorial, renderCollectionTabs };
+      })();
+
+      /* ------------------------------------------------------------------------
+         5. FILTER ENGINE
+         ------------------------------------------------------------------------ */
+      const FilterEngine = (() => {
+        const ALL_CATEGORIES = [...new Set(PRODUCTS.map((p) => p.category))];
+        const ALL_GENDERS = ['Erkaklar', 'Ayollar', 'Bolalar'];
+        const ALL_COLLECTIONS = [...new Set(PRODUCTS.map((p) => p.collection))];
+        const FILTER_SIZES = ['38', '39', '40', '41', '42', '43', '44', '45', 'S', 'M', 'L', 'XL'];
+
+        function buildFilterMarkup(targetIdPrefix) {
+          const f = AppState.filters;
+          return `
+            <div class="filter-group">
+              <div class="filter-group-title">Kategoriya</div>
+              <div class="filter-options">
+                ${ALL_CATEGORIES.map((cat) => `
+                  <label class="filter-checkbox">
+                    <input type="checkbox" data-filter-type="category" value="${cat}" ${f.categories.includes(cat) ? 'checked' : ''} />
+                    <span>${cat}</span>
+                  </label>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Jins</div>
+              <div class="filter-options">
+                ${ALL_GENDERS.map((g) => `
+                  <label class="filter-checkbox">
+                    <input type="checkbox" data-filter-type="gender" value="${g}" ${f.genders.includes(g) ? 'checked' : ''} />
+                    <span>${g}</span>
+                  </label>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">
+                <span>Maksimal narx</span>
+                <span>${formatUZS(f.maxPrice)}</span>
+              </div>
+              <input
+                type="range"
+                id="${targetIdPrefix}_priceRange"
+                min="140000"
+                max="${MAX_PRICE_LIMIT}"
+                step="50000"
+                value="${f.maxPrice}"
+                style="width:100%;accent-color:var(--accent);"
+              />
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">O'lcham</div>
+              <div class="size-chip-grid">
+                ${FILTER_SIZES.map((sz) => `
+                  <button type="button" class="size-chip ${f.sizes.includes(sz) ? 'active' : ''}" data-filter-size="${sz}">${sz}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Rang</div>
+              <div class="color-swatch-row">
+                ${Object.entries(COLOR_MAP).map(([cName, hex]) => `
+                  <button
+                    type="button"
+                    class="color-swatch-btn ${f.colors.includes(cName) ? 'active' : ''}"
+                    data-filter-color="${cName}"
+                    title="${cName}"
+                    aria-label="Rang: ${cName}"
+                    style="background-color:${hex};"
+                  ></button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Kolleksiya</div>
+              <div class="filter-options">
+                ${ALL_COLLECTIONS.map((col) => `
+                  <label class="filter-checkbox">
+                    <input type="checkbox" data-filter-type="collection" value="${col}" ${f.collections.includes(col) ? 'checked' : ''} />
+                    <span>${col}</span>
+                  </label>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Holat va aksiya</div>
+              <div class="filter-options">
+                <label class="filter-checkbox">
+                  <input type="checkbox" data-filter-flag="onlyDiscount" ${f.onlyDiscount ? 'checked' : ''} />
+                  <span>Faqat chegirmadagilar</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" data-filter-flag="onlyInStock" ${f.onlyInStock ? 'checked' : ''} />
+                  <span>Faqat mavjud (namuna)</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" data-filter-flag="onlyNew" ${f.onlyNew ? 'checked' : ''} />
+                  <span>Faqat yangi mahsulotlar</span>
+                </label>
+              </div>
+            </div>
+          `;
+        }
+
+        function attachFilterEvents(containerEl, prefix) {
+          if (!containerEl) return;
+
+          containerEl.querySelectorAll('input[data-filter-type="category"]').forEach((cb) => {
+            cb.addEventListener('change', () => {
+              const checked = [...containerEl.querySelectorAll('input[data-filter-type="category"]:checked')].map((el) => el.value);
+              AppState.filters.categories = checked;
+              syncAndRender(false);
+            });
+          });
+
+          containerEl.querySelectorAll('input[data-filter-type="gender"]').forEach((cb) => {
+            cb.addEventListener('change', () => {
+              const checked = [...containerEl.querySelectorAll('input[data-filter-type="gender"]:checked')].map((el) => el.value);
+              AppState.filters.genders = checked;
+              syncAndRender(false);
+            });
+          });
+
+          containerEl.querySelectorAll('input[data-filter-type="collection"]').forEach((cb) => {
+            cb.addEventListener('change', () => {
+              const checked = [...containerEl.querySelectorAll('input[data-filter-type="collection"]:checked')].map((el) => el.value);
+              AppState.filters.collections = checked;
+              syncAndRender(false);
+            });
+          });
+
+          containerEl.querySelectorAll('input[data-filter-flag]').forEach((cb) => {
+            cb.addEventListener('change', () => {
+              const flag = cb.getAttribute('data-filter-flag');
+              AppState.filters[flag] = cb.checked;
+              syncAndRender(false);
+            });
+          });
+
+          const rangeInput = containerEl.querySelector(`#${prefix}_priceRange`);
+          if (rangeInput) {
+            rangeInput.addEventListener('input', () => {
+              AppState.filters.maxPrice = Number(rangeInput.value);
+              ProductRenderer.renderCatalog();
+            });
+            rangeInput.addEventListener('change', () => {
+              syncAndRender(false);
+            });
+          }
+
+          containerEl.querySelectorAll('[data-filter-size]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const sz = btn.getAttribute('data-filter-size');
+              if (AppState.filters.sizes.includes(sz)) {
+                AppState.filters.sizes = AppState.filters.sizes.filter((x) => x !== sz);
+              } else {
+                AppState.filters.sizes.push(sz);
+              }
+              syncAndRender(false);
+            });
+          });
+
+          containerEl.querySelectorAll('[data-filter-color]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const cl = btn.getAttribute('data-filter-color');
+              if (AppState.filters.colors.includes(cl)) {
+                AppState.filters.colors = AppState.filters.colors.filter((x) => x !== cl);
+              } else {
+                AppState.filters.colors.push(cl);
+              }
+              syncAndRender(false);
+            });
+          });
+        }
+
+        function syncAndRender(rebuildBoth = true) {
+          const desktopEl = document.getElementById('filterControlsContainer');
+          const mobileEl = document.getElementById('mobileFilterBody');
+          const sortEl = document.getElementById('sortSelect');
+          if (sortEl) sortEl.value = AppState.sortBy;
+
+          if (rebuildBoth) {
+            if (desktopEl) {
+              desktopEl.innerHTML = buildFilterMarkup('desk');
+              attachFilterEvents(desktopEl, 'desk');
+            }
+            if (mobileEl) {
+              mobileEl.innerHTML = buildFilterMarkup('mob');
+              attachFilterEvents(mobileEl, 'mob');
+            }
+          }
+          ProductRenderer.renderCatalog();
+        }
+
+        function clearAll(showToast = true) {
+          AppState.filters = {
+            categories: [],
+            genders: [],
+            maxPrice: MAX_PRICE_LIMIT,
+            sizes: [],
+            colors: [],
+            collections: [],
+            onlyDiscount: false,
+            onlyInStock: false,
+            onlyNew: false
+          };
+          AppState.sortBy = 'featured';
+          AppState.activeCollectionTab = 'Barchasi';
+          CategoryManager.renderCollectionTabs();
+          syncAndRender(true);
+          if (showToast) {
+            NotificationSystem.notify('Barcha filtrlar tozalandi.');
+          }
+        }
+
+        return { syncAndRender, clearAll };
+      })();
+
+      /* ------------------------------------------------------------------------
+         6. SEARCH ENGINE (FULL-SCREEN OVERLAY)
+         ------------------------------------------------------------------------ */
+      const SearchEngine = (() => {
+        const overlay = document.getElementById('searchOverlay');
+        const input = document.getElementById('globalSearchInput');
+        const resultsArea = document.getElementById('searchResultsArea');
+
+        function saveRecent(term) {
+          const clean = (term || '').trim();
+          if (!clean) return;
+          AppState.recentSearches = [clean, ...AppState.recentSearches.filter((t) => t.toLowerCase() !== clean.toLowerCase())].slice(0, 6);
+          StorageManager.write('recent_searches', AppState.recentSearches);
+        }
+
+        function renderResults(queryText) {
+          const matches = searchCatalog(queryText);
+          const suggestions = ['Air Force 1', 'Dunk Low', 'Air Max 90', 'Tech Fleece', 'Mercurial', 'Ryukzak'];
+
+          const recentHtml = AppState.recentSearches.length > 0 ? `
+            <div style="margin-bottom:20px;">
+              <div style="font-size:0.82rem;font-weight:800;margin-bottom:8px;">Oxirgi qidiruvlar</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                ${AppState.recentSearches.map((term) => `<button type="button" class="tab-pill" data-search-term="${term}">${term}</button>`).join('')}
+              </div>
+            </div>
+          ` : '';
+
+          const suggestionsHtml = `
+            <div style="margin-bottom:24px;">
+              <div style="font-size:0.82rem;font-weight:800;margin-bottom:8px;">Tavsiya etilgan so'rovlar</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                ${suggestions.map((term) => `<button type="button" class="tab-pill" data-search-term="${term}">${term}</button>`).join('')}
+              </div>
+            </div>
+          `;
+
+          if (matches.length === 0) {
+            resultsArea.innerHTML = `
+              ${recentHtml}
+              ${suggestionsHtml}
+              <div style="background:var(--bg-surface);padding:32px;border-radius:var(--radius-md);text-align:center;">
+                <h3 style="margin:0 0 8px;">"${queryText}" bo'yicha mahsulot topilmadi</h3>
+                <p style="margin:0;color:var(--text-secondary);">Boshqa model nomini, kategoriya yoki kolleksiyani kiriting.</p>
+              </div>
+            `;
+          } else {
+            resultsArea.innerHTML = `
+              ${recentHtml}
+              ${suggestionsHtml}
+              <div style="font-size:0.9rem;font-weight:800;margin-bottom:14px;">Natijalar (${matches.length} ta)</div>
+              <div class="product-grid" id="searchGrid"></div>
+            `;
+            const grid = document.getElementById('searchGrid');
+            matches.slice(0, 12).forEach((p) => {
+              grid.appendChild(ProductRenderer.renderProductCard(p, true));
+            });
+          }
+
+          resultsArea.querySelectorAll('[data-search-term]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const t = btn.getAttribute('data-search-term');
+              input.value = t;
+              saveRecent(t);
+              renderResults(t);
+            });
+          });
+        }
+
+        function open() {
+          overlay.classList.add('open');
+          document.body.style.overflow = 'hidden';
+          renderResults(input.value);
+          window.setTimeout(() => input.focus(), 50);
+        }
+
+        function close() {
+          overlay.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+
+        input.addEventListener('input', () => renderResults(input.value));
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            saveRecent(input.value);
+            renderResults(input.value);
+          }
+        });
+
+        document.getElementById('openSearchBtn').addEventListener('click', open);
+        document.getElementById('closeSearchBtn').addEventListener('click', close);
+
+        return { open, close, isOpen: () => overlay.classList.contains('open') };
+      })();
+
+      /* ------------------------------------------------------------------------
+         8. PRODUCT DETAILS CONTROLLER (MODAL)
+         ------------------------------------------------------------------------ */
+      const ProductDetailsController = (() => {
+        function open(productId) {
+          const product = AppState.products.find((p) => p.id === productId);
+          if (!product) return;
+
+          let selectedColor = product.colors[0];
+          let selectedSize = product.isShoe ? null : product.sizes[0];
+          let quantity = 1;
+
+          const related = AppState.products
+            .filter((p) => p.id !== product.id && (p.category === product.category || p.collection === product.collection))
+            .slice(0, 3);
+
+          const bodyEl = document.getElementById('modalContentBody');
+          bodyEl.innerHTML = `
+            <div class="detail-grid">
+              <div>
+                <img id="detailMainImg" src="${product.image}" alt="${product.name}" class="detail-main-img" />
+                <div class="detail-thumbs">
+                  <img src="${product.image}" alt="${product.name} asosiy ko'rinish" class="detail-thumb active" data-thumb-src="${product.image}" />
+                  <img src="${product.altImage}" alt="${product.name} qo'shimcha ko'rinish" class="detail-thumb" data-thumb-src="${product.altImage}" />
+                </div>
+              </div>
+
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">
+                  ${product.category} &bull; ${product.collection} &bull; ${product.gender}
+                </div>
+                <h2 style="font-size:1.55rem;font-weight:900;margin:6px 0 10px;">${product.name}</h2>
+                <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:14px;">
+                  <span style="font-size:1.25rem;font-weight:900;">${formatUZS(product.price)}</span>
+                  ${product.prevPrice ? `<span style="text-decoration:line-through;color:var(--text-muted);">${formatUZS(product.prevPrice)}</span>` : ''}
+                  ${product.discountPercent > 0 ? `<span class="badge-tag badge-sale">-${product.discountPercent}%</span>` : ''}
+                </div>
+
+                <p style="font-size:0.9rem;color:var(--text-secondary);margin:0 0 16px;">${product.description}</p>
+                <p style="font-size:0.8rem;font-weight:700;color:${product.inStock ? 'var(--success)' : 'var(--accent)'};margin:0 0 16px;">
+                  Holati: ${product.inStock ? 'Sotuvda mavjud (namunaviy katalog ma\'lumoti)' : 'Vaqtincha tugagan (namunaviy)'}
+                </p>
+
+                <div style="margin-bottom:14px;">
+                  <div style="font-size:0.82rem;font-weight:800;margin-bottom:6px;">Rang: <span id="detailSelectedColorLabel">${selectedColor}</span></div>
+                  <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                    ${product.colors.map((c, idx) => `
+                      <button type="button" class="tab-pill ${idx === 0 ? 'active' : ''}" data-detail-color="${c}">${c}</button>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div style="margin-bottom:16px;">
+                  <div style="font-size:0.82rem;font-weight:800;margin-bottom:6px;">
+                    ${product.isShoe ? "Krossovka o'lchamini tanlang (majburiy):" : "O'lcham:"}
+                  </div>
+                  <div class="size-chip-grid" id="detailSizeGrid">
+                    ${product.sizes.map((sz) => `
+                      <button type="button" class="size-chip ${!product.isShoe && sz === selectedSize ? 'active' : ''}" data-detail-size="${sz}">${sz}</button>
+                    `).join('')}
+                  </div>
+                  <div id="detailSizeValidationMsg" class="form-error-msg"></div>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap;">
+                  <div class="qty-stepper">
+                    <button type="button" id="detailQtyDec" aria-label="Miqdorni kamaytirish">-</button>
+                    <span id="detailQtyVal">1</span>
+                    <button type="button" id="detailQtyInc" aria-label="Miqdorni oshirish">+</button>
+                  </div>
+                  <button type="button" class="btn btn-primary" id="detailAddToBagBtn" style="flex:1;min-width:180px;">Savatga qo'shish</button>
+                  <button type="button" class="btn btn-outline" id="detailFavBtn">Sevimli</button>
+                </div>
+
+                <div style="background:var(--bg-surface);padding:12px 14px;border-radius:var(--radius-sm);font-size:0.8rem;color:var(--text-secondary);">
+                  <strong>Yetkazib berish (namuna):</strong> O'zbekiston bo'ylab yetkazib berish. 500 000 so'mdan yuqori savatga bepul hisoblanadi. Kod: ${product.id}.
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:28px;padding-top:20px;border-top:1px solid var(--border-light);">
+              <h3 style="font-size:1.05rem;font-weight:800;margin:0 0 14px;">O'xshash mahsulotlar</h3>
+              <div class="product-grid" id="detailRelatedGrid"></div>
+            </div>
+          `;
+
+          const mainImg = document.getElementById('detailMainImg');
+          mainImg.addEventListener('error', () => applyImageFallback(mainImg, product.name));
+
+          bodyEl.querySelectorAll('.detail-thumb').forEach((th) => {
+            th.addEventListener('error', () => applyImageFallback(th, product.name));
+            th.addEventListener('click', () => {
+              bodyEl.querySelectorAll('.detail-thumb').forEach((x) => x.classList.remove('active'));
+              th.classList.add('active');
+              mainImg.src = th.getAttribute('data-thumb-src');
+            });
+          });
+
+          bodyEl.querySelectorAll('[data-detail-color]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              bodyEl.querySelectorAll('[data-detail-color]').forEach((b) => b.classList.remove('active'));
+              btn.classList.add('active');
+              selectedColor = btn.getAttribute('data-detail-color');
+              document.getElementById('detailSelectedColorLabel').textContent = selectedColor;
+            });
+          });
+
+          bodyEl.querySelectorAll('[data-detail-size]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              bodyEl.querySelectorAll('[data-detail-size]').forEach((b) => b.classList.remove('active'));
+              btn.classList.add('active');
+              selectedSize = btn.getAttribute('data-detail-size');
+              document.getElementById('detailSizeValidationMsg').textContent = '';
+            });
+          });
+
+          const qtyValEl = document.getElementById('detailQtyVal');
+          document.getElementById('detailQtyDec').addEventListener('click', () => {
+            if (quantity > 1) {
+              quantity -= 1;
+              qtyValEl.textContent = String(quantity);
+            }
+          });
+          document.getElementById('detailQtyInc').addEventListener('click', () => {
+            quantity += 1;
+            qtyValEl.textContent = String(quantity);
+          });
+
+          document.getElementById('detailAddToBagBtn').addEventListener('click', () => {
+            if (product.isShoe && !selectedSize) {
+              document.getElementById('detailSizeValidationMsg').textContent = "Iltimos, savatga qo'shishdan oldin krossovka o'lchamini tanlang.";
+              NotificationSystem.notify("Krossovka o'lchamini tanlang!", 'error');
+              return;
+            }
+            CartManager.addItem(product.id, selectedSize || product.sizes[0], selectedColor, quantity);
+            ModalController.close();
+            CartManager.open();
+          });
+
+          document.getElementById('detailFavBtn').addEventListener('click', () => {
+            FavoritesManager.toggle(product.id);
+          });
+
+          const relGrid = document.getElementById('detailRelatedGrid');
+          related.forEach((relProd) => {
+            relGrid.appendChild(ProductRenderer.renderProductCard(relProd, true));
+          });
+
+          ModalController.open();
+        }
+
+        return { open };
+      })();
+
+      /* ------------------------------------------------------------------------
+         9. CART MANAGER (LOCALSTORAGE PERSISTENT)
+         ------------------------------------------------------------------------ */
+      const CartManager = (() => {
+        const FREE_SHIPPING_THRESHOLD = 500000;
+        const STANDARD_SHIPPING_FEE = 35000;
+
+        function persist() {
+          StorageManager.write('cart', AppState.cart);
+          updateBadges();
+          renderDrawer();
+        }
+
+        function updateBadges() {
+          const totalQty = AppState.cart.reduce((sum, item) => sum + item.qty, 0);
+          const badge = document.getElementById('cartCountBadge');
+          const drawerCount = document.getElementById('cartDrawerTitleCount');
+          if (badge) {
+            badge.textContent = String(totalQty);
+            badge.classList.toggle('empty', totalQty === 0);
+          }
+          if (drawerCount) drawerCount.textContent = String(totalQty);
+        }
+
+        function addItem(productId, size, color, qty = 1) {
+          const prod = AppState.products.find((p) => p.id === productId);
+          if (!prod) return;
+          const existing = AppState.cart.find((i) => i.productId === productId && i.size === size && i.color === color);
+          if (existing) {
+            existing.qty += qty;
+          } else {
+            AppState.cart.push({
+              key: `${productId}__${size}__${color}`,
+              productId,
+              size,
+              color,
+              qty
+            });
+          }
+          persist();
+          NotificationSystem.notify(`${prod.name} savatga qo'shildi.`, 'success');
+        }
+
+        function updateQty(key, delta) {
+          const item = AppState.cart.find((i) => i.key === key);
+          if (!item) return;
+          item.qty += delta;
+          if (item.qty <= 0) {
+            AppState.cart = AppState.cart.filter((i) => i.key !== key);
+          }
+          persist();
+        }
+
+        function removeItem(key) {
+          AppState.cart = AppState.cart.filter((i) => i.key !== key);
+          persist();
+          NotificationSystem.notify("Mahsulot savatdan o'chirildi.");
+        }
+
+        function changeSize(key, newSize) {
+          const item = AppState.cart.find((i) => i.key === key);
+          if (item) {
+            item.size = newSize;
+            persist();
+          }
+        }
+
+        function changeColor(key, newColor) {
+          const item = AppState.cart.find((i) => i.key === key);
+          if (item) {
+            item.color = newColor;
+            persist();
+          }
+        }
+
+        function computeTotals() {
+          let originalSubtotal = 0;
+          let finalSubtotal = 0;
+
+          AppState.cart.forEach((entry) => {
+            const p = AppState.products.find((x) => x.id === entry.productId);
+            if (!p) return;
+            const orig = p.prevPrice && p.prevPrice > p.price ? p.prevPrice : p.price;
+            originalSubtotal += orig * entry.qty;
+            finalSubtotal += p.price * entry.qty;
+          });
+
+          const discountAmount = Math.max(0, originalSubtotal - finalSubtotal);
+          const deliveryFee = finalSubtotal === 0 ? 0 : (finalSubtotal >= FREE_SHIPPING_THRESHOLD ? 0 : STANDARD_SHIPPING_FEE);
+          const grandTotal = finalSubtotal + deliveryFee;
+
+          return { originalSubtotal, finalSubtotal, discountAmount, deliveryFee, grandTotal };
+        }
+
+        function renderDrawer() {
+          const container = document.getElementById('cartItemsContainer');
+          const footer = document.getElementById('cartFooterContainer');
+          if (!container || !footer) return;
+
+          if (AppState.cart.length === 0) {
+            container.innerHTML = `
+              <div style="text-align:center;padding:40px 16px;">
+                <h3 style="margin:0 0 8px;">Savatingiz hozircha bo'sh</h3>
+                <p style="margin:0 0 18px;color:var(--text-secondary);font-size:0.88rem;">Katalogdan krossovka yoki sport kiyim tanlang.</p>
+                <button type="button" class="btn btn-dark btn-sm" id="cartGoCatalogBtn">Katalogga o'tish</button>
+              </div>
+            `;
+            footer.innerHTML = '';
+            const goBtn = document.getElementById('cartGoCatalogBtn');
+            if (goBtn) {
+              goBtn.addEventListener('click', () => {
+                close();
+                document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+              });
+            }
+            return;
+          }
+
+          container.innerHTML = '';
+          AppState.cart.forEach((entry) => {
+            const p = AppState.products.find((x) => x.id === entry.productId);
+            if (!p) return;
+
+            const row = document.createElement('div');
+            row.className = 'cart-item-row';
+            row.innerHTML = `
+              <img src="${p.image}" alt="${p.name}" class="cart-item-img" />
+              <div>
+                <div style="display:flex;justify-content:space-between;gap:8px;">
+                  <strong style="font-size:0.9rem;">${p.name}</strong>
+                  <button type="button" style="font-size:0.78rem;color:var(--accent);font-weight:700;" data-remove-key="${entry.key}">O'chirish</button>
+                </div>
+                <div style="font-size:0.84rem;font-weight:700;margin:4px 0 8px;">${formatUZS(p.price * entry.qty)}</div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+                  <select aria-label="O'lcham" data-size-key="${entry.key}" style="padding:4px 6px;border-radius:4px;border:1px solid #ccc;font-size:0.78rem;">
+                    ${p.sizes.map((s) => `<option value="${s}" ${s === entry.size ? 'selected' : ''}>${s}</option>`).join('')}
+                  </select>
+                  <select aria-label="Rang" data-color-key="${entry.key}" style="padding:4px 6px;border-radius:4px;border:1px solid #ccc;font-size:0.78rem;">
+                    ${p.colors.map((c) => `<option value="${c}" ${c === entry.color ? 'selected' : ''}>${c}</option>`).join('')}
+                  </select>
+                </div>
+                <div class="qty-stepper">
+                  <button type="button" data-dec-key="${entry.key}" aria-label="Kamaytirish">-</button>
+                  <span>${entry.qty}</span>
+                  <button type="button" data-inc-key="${entry.key}" aria-label="Oshirish">+</button>
+                </div>
+              </div>
+            `;
+
+            const img = row.querySelector('img');
+            img.addEventListener('error', () => applyImageFallback(img, p.name));
+
+            row.querySelector('[data-remove-key]').addEventListener('click', () => removeItem(entry.key));
+            row.querySelector('[data-dec-key]').addEventListener('click', () => updateQty(entry.key, -1));
+            row.querySelector('[data-inc-key]').addEventListener('click', () => updateQty(entry.key, 1));
+            row.querySelector('[data-size-key]').addEventListener('change', (e) => changeSize(entry.key, e.target.value));
+            row.querySelector('[data-color-key]').addEventListener('change', (e) => changeColor(entry.key, e.target.value));
+
+            container.appendChild(row);
+          });
+
+          const t = computeTotals();
+          footer.innerHTML = `
+            <div style="display:flex;justify-content:space-between;font-size:0.84rem;margin-bottom:4px;">
+              <span>Oraliq jami:</span>
+              <strong>${formatUZS(t.finalSubtotal)}</strong>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:0.84rem;color:var(--success);margin-bottom:4px;">
+              <span>Chegirma tejamkorligi:</span>
+              <strong>-${formatUZS(t.discountAmount)}</strong>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:0.84rem;margin-bottom:8px;">
+              <span>Yetkazib berish (namuna):</span>
+              <strong>${t.deliveryFee === 0 ? "Bepul (500 000 so'mdan yuqori)" : formatUZS(t.deliveryFee)}</strong>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:1rem;font-weight:900;padding-top:8px;border-top:1px solid var(--border-light);margin-bottom:12px;">
+              <span>Jami to'lov:</span>
+              <span>${formatUZS(t.grandTotal)}</span>
+            </div>
+            <button type="button" class="btn btn-primary" id="startCheckoutBtn" style="width:100%;">Buyurtmani rasmiylashtirish (Namuna)</button>
+          `;
+
+          document.getElementById('startCheckoutBtn').addEventListener('click', () => {
+            close();
+            CheckoutController.openStep1();
+          });
+        }
+
+        function open() {
+          renderDrawer();
+          DrawerController.open('cartDrawer');
+        }
+
+        function close() {
+          DrawerController.close('cartDrawer');
+        }
+
+        return { addItem, updateBadges, renderDrawer, open, close, computeTotals };
+      })();
+
+      /* ------------------------------------------------------------------------
+         10. FAVORITES MANAGER (LOCALSTORAGE PERSISTENT)
+         ------------------------------------------------------------------------ */
+      const FavoritesManager = (() => {
+        function persist() {
+          StorageManager.write('favorites', AppState.favorites);
+          updateBadge();
+          renderDrawer();
+          ProductRenderer.renderCatalog();
+        }
+
+        function updateBadge() {
+          const count = AppState.favorites.length;
+          const badge = document.getElementById('favCountBadge');
+          const drawerCount = document.getElementById('favDrawerTitleCount');
+          if (badge) {
+            badge.textContent = String(count);
+            badge.classList.toggle('empty', count === 0);
+          }
+          if (drawerCount) drawerCount.textContent = String(count);
+        }
+
+        function toggle(productId) {
+          const prod = AppState.products.find((p) => p.id === productId);
+          if (!prod) return;
+          if (AppState.favorites.includes(productId)) {
+            AppState.favorites = AppState.favorites.filter((id) => id !== productId);
+            NotificationSystem.notify(`${prod.name} sevimlilardan olib tashlandi.`);
+          } else {
+            AppState.favorites.push(productId);
+            NotificationSystem.notify(`${prod.name} sevimlilarga qo'shildi.`, 'success');
+          }
+          persist();
+        }
+
+        function renderDrawer() {
+          const container = document.getElementById('favoritesItemsContainer');
+          if (!container) return;
+
+          if (AppState.favorites.length === 0) {
+            container.innerHTML = `
+              <div style="text-align:center;padding:40px 16px;">
+                <h3 style="margin:0 0 8px;">Sevimlilar ro'yxati bo'sh</h3>
+                <p style="margin:0;color:var(--text-secondary);font-size:0.86rem;">Yurakcha belgisini bosib yoqtirgan modellarni saqlang.</p>
+              </div>
+            `;
+            return;
+          }
+
+          container.innerHTML = '';
+          AppState.favorites.forEach((id) => {
+            const p = AppState.products.find((x) => x.id === id);
+            if (!p) return;
+            const row = document.createElement('div');
+            row.className = 'cart-item-row';
+            row.innerHTML = `
+              <img src="${p.image}" alt="${p.name}" class="cart-item-img" />
+              <div>
+                <strong style="font-size:0.9rem;display:block;">${p.name}</strong>
+                <div style="font-size:0.84rem;font-weight:700;margin:4px 0 8px;">${formatUZS(p.price)}</div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <button type="button" class="btn btn-dark btn-sm" data-fav-view="${p.id}">Ko'rish</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-fav-remove="${p.id}">O'chirish</button>
+                </div>
+              </div>
+            `;
+            const img = row.querySelector('img');
+            img.addEventListener('error', () => applyImageFallback(img, p.name));
+
+            row.querySelector('[data-fav-view]').addEventListener('click', () => {
+              DrawerController.close('favoritesDrawer');
+              ProductDetailsController.open(p.id);
+            });
+            row.querySelector('[data-fav-remove]').addEventListener('click', () => toggle(p.id));
+            container.appendChild(row);
+          });
+        }
+
+        return { toggle, updateBadge, renderDrawer };
+      })();
+
+      /* ------------------------------------------------------------------------
+         11. CHECKOUT CONTROLLER (MULTI-STEP DEMO VALIDATION)
+         ------------------------------------------------------------------------ */
+      const CheckoutController = (() => {
+        const draft = {
+          firstName: '',
+          lastName: '',
+          phone: '',
+          email: '',
+          region: 'Toshkent shahri',
+          city: '',
+          district: '',
+          address: '',
+          paymentMethod: 'Naqd pul'
+        };
+
+        function openStep1() {
+          if (AppState.cart.length === 0) {
+            NotificationSystem.notify("Buyurtma uchun avval savatga mahsulot qo'shing.", 'error');
+            return;
+          }
+          const body = document.getElementById('modalContentBody');
+          body.innerHTML = `
+            <div class="sample-pill">Namoyish buyurtma &bull; 1/4 bosqich: Mijoz ma'lumotlari</div>
+            <h2 style="margin:0 0 14px;font-weight:900;">1. Xaridor ma'lumotlari</h2>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin:0 0 16px;">Eslatma: Bu frontend namoyishi, haqiqiy to'lov yoki buyurtma yuborilmaydi.</p>
+            <form id="checkoutStep1Form" novalidate>
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="coFirstName">Ism *</label>
+                  <input type="text" id="coFirstName" value="${draft.firstName}" required />
+                  <div class="form-error-msg" id="errFirstName"></div>
+                </div>
+                <div class="form-field">
+                  <label for="coLastName">Familiya *</label>
+                  <input type="text" id="coLastName" value="${draft.lastName}" required />
+                  <div class="form-error-msg" id="errLastName"></div>
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="coPhone">Telefon raqami *</label>
+                  <input type="tel" id="coPhone" placeholder="+998 90 123 45 67" value="${draft.phone}" required />
+                  <div class="form-error-msg" id="errPhone"></div>
+                </div>
+                <div class="form-field">
+                  <label for="coEmail">Email *</label>
+                  <input type="email" id="coEmail" placeholder="ism@misol.uz" value="${draft.email}" required />
+                  <div class="form-error-msg" id="errEmail"></div>
+                </div>
+              </div>
+              <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:12px;">
+                <button type="submit" class="btn btn-dark">Keyingi bosqich: Yetkazib berish &rarr;</button>
+              </div>
+            </form>
+          `;
+
+          document.getElementById('checkoutStep1Form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fn = document.getElementById('coFirstName').value.trim();
+            const ln = document.getElementById('coLastName').value.trim();
+            const ph = document.getElementById('coPhone').value.trim();
+            const em = document.getElementById('coEmail').value.trim();
+
+            let ok = true;
+            document.getElementById('errFirstName').textContent = fn.length < 2 ? 'Ismni kiriting (kamida 2 harf).' : '';
+            if (fn.length < 2) ok = false;
+
+            document.getElementById('errLastName').textContent = ln.length < 2 ? 'Familiyani kiriting.' : '';
+            if (ln.length < 2) ok = false;
+
+            document.getElementById('errPhone').textContent = ph.replace(/\D/g, '').length < 9 ? "To'g'ri telefon raqamini kiriting." : '';
+            if (ph.replace(/\D/g, '').length < 9) ok = false;
+
+            document.getElementById('errEmail').textContent = !em.includes('@') || !em.includes('.') ? "To'g'ri email kiriting." : '';
+            if (!em.includes('@') || !em.includes('.')) ok = false;
+
+            if (!ok) return;
+            draft.firstName = fn;
+            draft.lastName = ln;
+            draft.phone = ph;
+            draft.email = em;
+            openStep2();
+          });
+
+          ModalController.open();
+        }
+
+        function openStep2() {
+          const regions = [
+            'Toshkent shahri', 'Toshkent viloyati', 'Andijon viloyati', 'Buxoro viloyati',
+            'Farg\'ona viloyati', 'Jizzax viloyati', 'Xorazm viloyati', 'Namangan viloyati',
+            'Navoiy viloyati', 'Qashqadaryo viloyati', 'Samarqand viloyati', 'Sirdaryo viloyati',
+            'Surxondaryo viloyati', 'Qoraqalpog\'iston Respublikasi'
+          ];
+          const body = document.getElementById('modalContentBody');
+          body.innerHTML = `
+            <div class="sample-pill">Namoyish buyurtma &bull; 2/4 bosqich: Yetkazib berish</div>
+            <h2 style="margin:0 0 14px;font-weight:900;">2. Yetkazib berish manzili</h2>
+            <form id="checkoutStep2Form" novalidate>
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="coRegion">Viloyat *</label>
+                  <select id="coRegion">
+                    ${regions.map((r) => `<option value="${r}" ${draft.region === r ? 'selected' : ''}>${r}</option>`).join('')}
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="coCity">Shahar *</label>
+                  <input type="text" id="coCity" value="${draft.city}" required />
+                  <div class="form-error-msg" id="errCity"></div>
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="coDistrict">Tuman *</label>
+                  <input type="text" id="coDistrict" value="${draft.district}" required />
+                  <div class="form-error-msg" id="errDistrict"></div>
+                </div>
+                <div class="form-field">
+                  <label for="coAddress">To'liq manzil *</label>
+                  <input type="text" id="coAddress" placeholder="Ko'cha, uy, xonadon" value="${draft.address}" required />
+                  <div class="form-error-msg" id="errAddress"></div>
+                </div>
+              </div>
+              <div style="display:flex;justify-content:space-between;gap:10px;margin-top:12px;">
+                <button type="button" class="btn btn-outline" id="backToStep1Btn">&larr; Orqaga</button>
+                <button type="submit" class="btn btn-dark">Keyingi bosqich: To'lov usuli &rarr;</button>
+              </div>
+            </form>
+          `;
+
+          document.getElementById('backToStep1Btn').addEventListener('click', openStep1);
+          document.getElementById('checkoutStep2Form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const reg = document.getElementById('coRegion').value;
+            const ct = document.getElementById('coCity').value.trim();
+            const ds = document.getElementById('coDistrict').value.trim();
+            const ad = document.getElementById('coAddress').value.trim();
+
+            let ok = true;
+            document.getElementById('errCity').textContent = ct.length < 2 ? 'Shaharni kiriting.' : '';
+            if (ct.length < 2) ok = false;
+
+            document.getElementById('errDistrict').textContent = ds.length < 2 ? 'Tumanni kiriting.' : '';
+            if (ds.length < 2) ok = false;
+
+            document.getElementById('errAddress').textContent = ad.length < 4 ? "To'liq manzilni kiriting." : '';
+            if (ad.length < 4) ok = false;
+
+            if (!ok) return;
+            draft.region = reg;
+            draft.city = ct;
+            draft.district = ds;
+            draft.address = ad;
+            openStep3();
+          });
+        }
+
+        function openStep3() {
+          const methods = [
+            'Naqd pul',
+            'Yetkazib berishda to\'lov',
+            'Boshqa to\'lov usuli (namunaviy)'
+          ];
+          const body = document.getElementById('modalContentBody');
+          body.innerHTML = `
+            <div class="sample-pill">Namoyish buyurtma &bull; 3/4 bosqich: To'lov usuli</div>
+            <h2 style="margin:0 0 14px;font-weight:900;">3. To'lov usulini tanlang</h2>
+            <p style="font-size:0.84rem;color:var(--text-secondary);margin:0 0 16px;">Faqat namunaviy tanlov; real to'lov shlyuziga ulanmagan.</p>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px;">
+              ${methods.map((m) => `
+                <label class="filter-checkbox" style="background:var(--bg-surface);padding:12px 14px;border-radius:var(--radius-sm);">
+                  <input type="radio" name="coPayMethod" value="${m}" ${draft.paymentMethod === m ? 'checked' : ''} />
+                  <strong>${m}</strong>
+                </label>
+              `).join('')}
+            </div>
+            <div style="display:flex;justify-content:space-between;gap:10px;">
+              <button type="button" class="btn btn-outline" id="backToStep2Btn">&larr; Orqaga</button>
+              <button type="button" class="btn btn-primary" id="confirmDemoOrderBtn">Buyurtmani tasdiqlash (Namuna)</button>
+            </div>
+          `;
+
+          document.getElementById('backToStep2Btn').addEventListener('click', openStep2);
+          document.getElementById('confirmDemoOrderBtn').addEventListener('click', () => {
+            const chosen = document.querySelector('input[name="coPayMethod"]:checked');
+            if (chosen) draft.paymentMethod = chosen.value;
+            openStep4();
+          });
+        }
+
+        function openStep4() {
+          const totals = CartManager.computeTotals();
+          const linesHtml = AppState.cart.map((entry) => {
+            const p = AppState.products.find((x) => x.id === entry.productId);
+            if (!p) return '';
+            return `<li style="margin-bottom:6px;">${p.name} &mdash; O'lcham: <strong>${entry.size}</strong>, Rang: ${entry.color}, Soni: <strong>${entry.qty}</strong> (${formatUZS(p.price * entry.qty)})</li>`;
+          }).join('');
+
+          const body = document.getElementById('modalContentBody');
+          body.innerHTML = `
+            <div class="sample-pill" style="background:var(--success);">Namoyish yakuni &bull; 4/4 bosqich</div>
+            <h2 style="margin:0 0 10px;font-weight:900;">4. Namunaviy buyurtma tasdiqlandi</h2>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin:0 0 16px;">
+              Bu faqat frontend namoyish xulosasi. Haqiqiy buyurtma yaratilmadi va to'lov yechilmadi.
+            </p>
+            <div style="background:var(--bg-surface);padding:16px;border-radius:var(--radius-md);margin-bottom:16px;">
+              <div style="font-weight:800;margin-bottom:8px;">Xaridor va manzil:</div>
+              <div style="font-size:0.86rem;">${draft.firstName} ${draft.lastName} &bull; ${draft.phone} &bull; ${draft.email}</div>
+              <div style="font-size:0.86rem;margin-top:4px;">${draft.region}, ${draft.city}, ${draft.district}, ${draft.address}</div>
+              <div style="font-size:0.86rem;margin-top:4px;">To'lov usuli: <strong>${draft.paymentMethod}</strong></div>
+            </div>
+            <div style="background:var(--bg-surface);padding:16px;border-radius:var(--radius-md);margin-bottom:16px;">
+              <div style="font-weight:800;margin-bottom:8px;">Mahsulotlar:</div>
+              <ul style="margin:0 0 10px;padding-left:18px;font-size:0.86rem;">${linesHtml}</ul>
+              <div style="font-size:1rem;font-weight:900;">Jami summa: ${formatUZS(totals.grandTotal)}</div>
+            </div>
+            <button type="button" class="btn btn-dark" id="finishDemoCheckoutBtn">Yopish va savatni tozalash</button>
+          `;
+
+          document.getElementById('finishDemoCheckoutBtn').addEventListener('click', () => {
+            AppState.cart = [];
+            StorageManager.write('cart', []);
+            CartManager.updateBadges();
+            CartManager.renderDrawer();
+            ModalController.close();
+            NotificationSystem.notify("Namunaviy buyurtma xulosasi yopildi.", 'success');
+          });
+        }
+
+        return { openStep1 };
+      })();
+
+      /* ------------------------------------------------------------------------
+         12 & 13. MODAL, DRAWER & NAVIGATION CONTROLLER
+         ------------------------------------------------------------------------ */
+      const DrawerController = (() => {
+        const backdrop = document.getElementById('backdropOverlay');
+        let activeDrawerId = null;
+
+        function open(drawerId) {
+          if (activeDrawerId && activeDrawerId !== drawerId) {
+            const prev = document.getElementById(activeDrawerId);
+            if (prev) prev.classList.remove('open');
+          }
+          const drawer = document.getElementById(drawerId);
+          if (!drawer) return;
+          activeDrawerId = drawerId;
+          drawer.classList.add('open');
+          backdrop.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function close(drawerId = null) {
+          const targetId = drawerId || activeDrawerId;
+          if (targetId) {
+            const drawer = document.getElementById(targetId);
+            if (drawer) drawer.classList.remove('open');
+          }
+          activeDrawerId = null;
+          backdrop.classList.remove('open');
+          if (!ModalController.isOpen() && !SearchEngine.isOpen()) {
+            document.body.style.overflow = '';
+          }
+        }
+
+        backdrop.addEventListener('click', () => {
+          close();
+          ModalController.close();
+        });
+
+        return { open, close };
+      })();
+
+      const ModalController = (() => {
+        const wrapper = document.getElementById('modalWrapper');
+        const backdrop = document.getElementById('backdropOverlay');
+
+        function open() {
+          wrapper.classList.add('open');
+          backdrop.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function close() {
+          wrapper.classList.remove('open');
+          backdrop.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+
+        function openAccountDemoModal() {
+          document.getElementById('modalContentBody').innerHTML = `
+            <div class="sample-pill">Namoyish profil va sharhlar</div>
+            <h2 style="margin:0 0 10px;font-weight:900;">VELOX SPORT Mijoz oynasi (Namuna)</h2>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin:0 0 16px;">
+              Saqlangan sevimlilar soni: <strong>${AppState.favorites.length}</strong> ta &bull; Savatdagi qatorlar: <strong>${AppState.cart.length}</strong> ta.
+            </p>
+            <div style="background:var(--bg-surface);padding:14px;border-radius:var(--radius-md);font-size:0.85rem;">
+              <strong>Aloqa (namuna):</strong> support@veloxsport-demo.uz &bull; Toshkent shahri
+            </div>
+          `;
+          open();
+        }
+
+        document.getElementById('modalCloseBtn').addEventListener('click', close);
+        wrapper.addEventListener('click', (e) => {
+          if (e.target === wrapper) close();
+        });
+
+        return { open, close, openAccountDemoModal, isOpen: () => wrapper.classList.contains('open') };
+      })();
+
+      const NavigationController = (() => {
+        const megaMenu = document.getElementById('megaMenu');
+        const megaContent = document.getElementById('megaMenuContent');
+        let currentMegaKey = null;
+
+        const MEGA_CONFIGS = {
+          yangi: {
+            col1Title: 'Yangi kelganlar',
+            col1: ['Nike Air Max DN', 'Nike V2K Run', 'Nike Dunk Low', 'Nike Tech Fleece Hoodie'],
+            col2Title: 'Kolleksiyalar',
+            col2: ['Yangi mahsulotlar', 'Trenddagilar', 'Cheklangan nashr'],
+            col3Title: 'Jins bo\'yicha',
+            col3: ['Erkaklar', 'Ayollar', 'Bolalar'],
+            card: { title: 'Yangi mavsum krossovkalari', sub: 'UZS katalogida ko\'ring', img: PHOTO_BANK.sneakerRed }
+          },
+          erkaklar: {
+            col1Title: 'Erkaklar bo\'limi',
+            col1: ['Krossovkalar', 'Yugurish poyabzallari', 'Futbol mahsulotlari'],
+            col2Title: 'Kiyimlar',
+            col2: ['Sport kiyimlari', 'Kundalik kiyimlar'],
+            col3Title: 'Aksessuarlar',
+            col3: ['Aksessuarlar'],
+            card: { title: 'Erkaklar sport va ko\'cha uslubi', sub: 'Krossovka va xudilar', img: PHOTO_BANK.sneakerWhite }
+          },
+          ayollar: {
+            col1Title: 'Ayollar bo\'limi',
+            col1: ['Krossovkalar', 'Yugurish poyabzallari'],
+            col2Title: 'Kiyimlar',
+            col2: ['Sport kiyimlari', 'Kundalik kiyimlar'],
+            col3Title: 'Aksessuarlar',
+            col3: ['Aksessuarlar'],
+            card: { title: 'Ayollar kolleksiyasi', sub: 'Yengil va qulay siluetlar', img: PHOTO_BANK.sneakerRetro }
+          },
+          bolalar: {
+            col1Title: 'Bolalar bo\'limi',
+            col1: ['Krossovkalar', 'Futbol mahsulotlari'],
+            col2Title: 'Kiyim va anjomlar',
+            col2: ['Kundalik kiyimlar', 'Aksessuarlar'],
+            col3Title: 'Mashhur modellar',
+            col3: ['Nike Ja', 'Nike Phantom', 'Nike Sportswear Shorts'],
+            card: { title: 'Bolalar uchun faol kunlar', sub: 'Chidamli va yengil tanlov', img: PHOTO_BANK.sneakerSport }
+          },
+          krossovkalar: {
+            col1Title: 'Mashhur liniyalar',
+            col1: ['Air Force 1 \'07', 'Dunk Low', 'Air Max 90', 'Vomero 5'],
+            col2Title: 'Yugurish va basketbol',
+            col2: ['Pegasus', 'Vaporfly', 'LeBron', 'Sabrina'],
+            col3Title: 'Futbol butsalar',
+            col3: ['Mercurial', 'Tiempo', 'Phantom'],
+            card: { title: '30+ krossovka modeli', sub: 'O\'lcham va rang tanlovi bilan', img: PHOTO_BANK.sneakerRunner }
+          },
+          kiyimlar: {
+            col1Title: 'Sport kiyimlari',
+            col1: ['Nike Tech Fleece Hoodie', 'Nike Windrunner Jacket', 'Nike Tracksuit'],
+            col2Title: 'Futbolka va shimlar',
+            col2: ['Nike Sportswear T-Shirt', 'Nike Dri-FIT T-Shirt', 'Nike Training Pants'],
+            col3Title: 'Kategoriya',
+            col3: ['Sport kiyimlari', 'Kundalik kiyimlar'],
+            card: { title: 'Sport va kundalik kiyimlar', sub: 'Qulay kesim va matolar', img: PHOTO_BANK.hoodie }
+          },
+          aksessuarlar: {
+            col1Title: 'Sumka va ryukzaklar',
+            col1: ['Nike Sports Backpack', 'Nike Training Bag', 'Nike Gym Bag'],
+            col2Title: 'Qo\'shimcha anjomlar',
+            col2: ['Nike Socks', 'Nike Caps', 'Nike Water Bottle'],
+            col3Title: 'Mashg\'ulot',
+            col3: ['Nike Sports Gloves', 'Nike Training Accessories'],
+            card: { title: 'Aksessuarlar bo\'limi', sub: 'Ryukzak, kepka va paypoqlar', img: PHOTO_BANK.backpack }
+          }
+        };
+
+        function toggleMega(key, triggerBtn) {
+          if (currentMegaKey === key && megaMenu.classList.contains('open')) {
+            closeMega();
+            return;
+          }
+          const cfg = MEGA_CONFIGS[key];
+          if (!cfg) return;
+
+          document.querySelectorAll('.desktop-nav .nav-link').forEach((b) => b.setAttribute('aria-expanded', 'false'));
+          if (triggerBtn) triggerBtn.setAttribute('aria-expanded', 'true');
+          currentMegaKey = key;
+
+          const makeCol = (title, items) => `
+            <div>
+              <h4 class="mega-col-title">${title}</h4>
+              <ul class="mega-list">
+                ${items.map((txt) => `<li><button type="button" data-mega-query="${txt}">${txt}</button></li>`).join('')}
+              </ul>
+            </div>
+          `;
+
+          megaContent.innerHTML = `
+            ${makeCol(cfg.col1Title, cfg.col1)}
+            ${makeCol(cfg.col2Title, cfg.col2)}
+            ${makeCol(cfg.col3Title, cfg.col3)}
+            <div class="mega-featured-card">
+              <img src="${cfg.card.img}" alt="${cfg.card.title}" />
+              <div class="mega-featured-body">
+                <p class="mega-featured-title">${cfg.card.title}</p>
+                <p class="mega-featured-sub">${cfg.card.sub}</p>
+              </div>
+            </div>
+          `;
+
+          const cardImg = megaContent.querySelector('.mega-featured-card img');
+          cardImg.addEventListener('error', () => applyImageFallback(cardImg, cfg.card.title));
+
+          megaContent.querySelectorAll('[data-mega-query]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const q = btn.getAttribute('data-mega-query');
+              closeMega();
+              FilterEngine.clearAll(false);
+              if (['Erkaklar', 'Ayollar', 'Bolalar'].includes(q)) {
+                AppState.filters.genders = [q];
+              } else if (['Krossovkalar', 'Yugurish poyabzallari', 'Futbol mahsulotlari', 'Sport kiyimlari', 'Kundalik kiyimlar', 'Aksessuarlar'].includes(q)) {
+                AppState.filters.categories = [q];
+              } else if (COLLECTIONS_LIST.includes(q)) {
+                AppState.filters.collections = [q];
+              } else {
+                const matchProd = AppState.products.find((p) => p.name.toLowerCase().includes(q.toLowerCase()));
+                if (matchProd) {
+                  ProductDetailsController.open(matchProd.id);
+                  return;
+                }
+              }
+              FilterEngine.syncAndRender();
+              document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+            });
+          });
+
+          megaMenu.classList.add('open');
+        }
+
+        function closeMega() {
+          megaMenu.classList.remove('open');
+          currentMegaKey = null;
+          document.querySelectorAll('.desktop-nav .nav-link').forEach((b) => b.setAttribute('aria-expanded', 'false'));
+        }
+
+        function initMobileNav() {
+          const body = document.getElementById('mobileNavBody');
+          const links = ['Yangi mahsulotlar', 'Erkaklar', 'Ayollar', 'Bolalar', 'Krossovkalar', 'Kiyimlar', 'Aksessuarlar', 'Chegirmalar'];
+          body.innerHTML = `
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              ${links.map((label) => `
+                <button type="button" class="btn btn-outline" style="justify-content:flex-start;" data-mob-nav="${label}">${label}</button>
+              `).join('')}
+            </div>
+          `;
+          body.querySelectorAll('[data-mob-nav]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const lbl = btn.getAttribute('data-mob-nav');
+              DrawerController.close('mobileNavDrawer');
+              FilterEngine.clearAll(false);
+              if (lbl === 'Chegirmalar') AppState.filters.onlyDiscount = true;
+              else if (lbl === 'Yangi mahsulotlar') AppState.filters.onlyNew = true;
+              else if (['Erkaklar', 'Ayollar', 'Bolalar'].includes(lbl)) AppState.filters.genders = [lbl];
+              else if (lbl === 'Krossovkalar') AppState.filters.categories = ['Krossovkalar'];
+              else if (lbl === 'Kiyimlar') AppState.filters.categories = ['Sport kiyimlari', 'Kundalik kiyimlar'];
+              else if (lbl === 'Aksessuarlar') AppState.filters.categories = ['Aksessuarlar'];
+              FilterEngine.syncAndRender();
+              document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+            });
+          });
+        }
+
+        document.querySelectorAll('.desktop-nav .nav-link[data-mega]').forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMega(btn.getAttribute('data-mega'), btn);
+          });
+        });
+
+        document.querySelectorAll('[data-quick-filter]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            closeMega();
+            const val = btn.getAttribute('data-quick-filter');
+            FilterEngine.clearAll(false);
+            if (val === 'sale') AppState.filters.onlyDiscount = true;
+            else if (val === 'new') AppState.filters.onlyNew = true;
+            else if (val === 'erkaklar') AppState.filters.genders = ['Erkaklar'];
+            else if (val === 'ayollar') AppState.filters.genders = ['Ayollar'];
+            else if (val === 'bolalar') AppState.filters.genders = ['Bolalar'];
+            FilterEngine.syncAndRender();
+            document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+
+        document.addEventListener('click', (e) => {
+          if (!megaMenu.contains(e.target) && !e.target.closest('.desktop-nav')) {
+            closeMega();
+          }
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            closeMega();
+            SearchEngine.close();
+            DrawerController.close();
+            ModalController.close();
+          }
+        });
+
+        window.addEventListener('scroll', () => {
+          const header = document.getElementById('siteHeader');
+          if (header) {
+            header.classList.toggle('scrolled', window.scrollY > 12);
+          }
+        });
+
+        initMobileNav();
+
+        return { closeMega };
+      })();
+
+      /* ------------------------------------------------------------------------
+         16. ANIMATION CONTROLLER & STATIC SECTIONS RENDERER
+         ------------------------------------------------------------------------ */
+      const AnimationController = (() => {
+        function initScrollReveal() {
+          const els = document.querySelectorAll('.reveal');
+          if (!('IntersectionObserver' in window)) {
+            els.forEach((el) => el.classList.add('visible'));
+            return;
+          }
+          const obs = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('visible');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.08 }
+          );
+          els.forEach((el) => obs.observe(el));
+        }
+
+        function initPromoRotator() {
+          const el = document.getElementById('promoText');
+          const setPromo = (idx) => {
+            AppState.promoIndex = (idx + PROMO_MESSAGES.length) % PROMO_MESSAGES.length;
+            if (el) el.textContent = PROMO_MESSAGES[AppState.promoIndex];
+            StorageManager.write('promo_idx', AppState.promoIndex);
+          };
+          setPromo(AppState.promoIndex);
+
+          document.getElementById('promoPrevBtn').addEventListener('click', () => setPromo(AppState.promoIndex - 1));
+          document.getElementById('promoNextBtn').addEventListener('click', () => setPromo(AppState.promoIndex + 1));
+
+          window.setInterval(() => {
+            setPromo(AppState.promoIndex + 1);
+          }, 5000);
+        }
+
+        return { initScrollReveal, initPromoRotator };
+      })();
+
+      function renderStaticSections() {
+        // Why shop with us
+        const whyGrid = document.getElementById('whyUsGrid');
+        if (whyGrid) {
+          whyGrid.innerHTML = WHY_SHOP_ITEMS.map((item) => `
+            <div class="feature-box">
+              <span class="feature-box-num">${item.num}</span>
+              <h3 class="feature-box-title">${item.title}</h3>
+              <p class="feature-box-desc">${item.desc}</p>
+            </div>
+          `).join('');
+        }
+
+        // FAQ Accordion
+        const faqEl = document.getElementById('faqAccordion');
+        if (faqEl) {
+          faqEl.innerHTML = FAQ_ITEMS.map((f, idx) => `
+            <div class="faq-item ${idx === 0 ? 'open' : ''}">
+              <button type="button" class="faq-trigger" aria-expanded="${idx === 0}">
+                <span>${f.q}</span>
+                <span>${idx === 0 ? '-' : '+'}</span>
+              </button>
+              <div class="faq-panel">${f.a}</div>
+            </div>
+          `).join('');
+
+          faqEl.querySelectorAll('.faq-trigger').forEach((trig) => {
+            trig.addEventListener('click', () => {
+              const item = trig.parentElement;
+              const isOpen = item.classList.toggle('open');
+              trig.setAttribute('aria-expanded', String(isOpen));
+              trig.lastElementChild.textContent = isOpen ? '-' : '+';
+            });
+          });
+        }
+
+        // Sample reviews
+        const revGrid = document.getElementById('sampleReviewsGrid');
+        if (revGrid) {
+          revGrid.innerHTML = SAMPLE_REVIEWS.map((r) => `
+            <article class="review-card">
+              <span class="sample-pill">Namunaviy sharh</span>
+              <p style="font-size:0.88rem;margin:0 0 12px;">"${r.text}"</p>
+              <div style="font-size:0.82rem;font-weight:800;">${r.author} &bull; <span style="color:var(--text-muted);font-weight:600;">${r.city}</span></div>
+            </article>
+          `).join('');
+        }
+
+        const yr = document.getElementById('copyrightYear');
+        if (yr) yr.textContent = String(Math.max(2026, new Date().getFullYear()));
+      }
+
+      /* ------------------------------------------------------------------------
+         INITIALIZATION
+         ------------------------------------------------------------------------ */
+      function initApp() {
+        try {
+          const heroImg = document.getElementById('heroImg');
+          if (heroImg) {
+            heroImg.addEventListener('error', () => applyImageFallback(heroImg, 'VELOX SPORT'));
+          }
+
+          document.getElementById('heroExploreBtn').addEventListener('click', () => {
+            document.getElementById('collectionsSection').scrollIntoView({ behavior: 'smooth' });
+          });
+          document.getElementById('heroShopBtn').addEventListener('click', () => {
+            document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+          });
+
+          document.querySelectorAll('.category-group-tabs .tab-pill').forEach((tab) => {
+            tab.addEventListener('click', () => {
+              document.querySelectorAll('.category-group-tabs .tab-pill').forEach((t) => {
+                t.classList.remove('active');
+                t.setAttribute('aria-selected', 'false');
+              });
+              tab.classList.add('active');
+              tab.setAttribute('aria-selected', 'true');
+              AppState.activeCategoryGroup = tab.getAttribute('data-cat-group');
+              CategoryManager.renderCategories();
+            });
+          });
+
+          document.getElementById('sortSelect').addEventListener('change', (e) => {
+            AppState.sortBy = e.target.value;
+            ProductRenderer.renderCatalog();
+          });
+
+          document.getElementById('clearAllFiltersTopBtn').addEventListener('click', () => FilterEngine.clearAll(true));
+          document.getElementById('mobileClearFiltersBtn').addEventListener('click', () => FilterEngine.clearAll(true));
+          document.getElementById('mobileApplyFiltersBtn').addEventListener('click', () => {
+            DrawerController.close('mobileFilterDrawer');
+            document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+          });
+
+          document.getElementById('mobileMenuBtn').addEventListener('click', () => DrawerController.open('mobileNavDrawer'));
+          document.getElementById('closeMobileNavBtn').addEventListener('click', () => DrawerController.close('mobileNavDrawer'));
+          document.getElementById('openMobileFiltersBtn').addEventListener('click', () => DrawerController.open('mobileFilterDrawer'));
+          document.getElementById('closeMobileFilterBtn').addEventListener('click', () => DrawerController.close('mobileFilterDrawer'));
+          document.getElementById('openCartBtn').addEventListener('click', CartManager.open);
+          document.getElementById('closeCartBtn').addEventListener('click', CartManager.close);
+          document.getElementById('openFavoritesBtn').addEventListener('click', () => {
+            FavoritesManager.renderDrawer();
+            DrawerController.open('favoritesDrawer');
+          });
+          document.getElementById('closeFavoritesBtn').addEventListener('click', () => DrawerController.close('favoritesDrawer'));
+          document.getElementById('openAccountBtn').addEventListener('click', ModalController.openAccountDemoModal);
+          document.getElementById('footerOpenAccountBtn').addEventListener('click', ModalController.openAccountDemoModal);
+
+          document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const emailInput = document.getElementById('newsletterEmail');
+            const fb = document.getElementById('newsletterFeedback');
+            const val = emailInput.value.trim();
+            if (!val || !val.includes('@')) {
+              fb.style.color = '#ff8a80';
+              fb.textContent = "Iltimos, to'g'ri email manzil kiriting.";
+              return;
+            }
+            fb.style.color = '#81c784';
+            fb.textContent = "Obuna so'rovingiz qabul qilindi (namoyish).";
+            emailInput.value = '';
+            NotificationSystem.notify("Yangiliklarga obuna qayd etildi (namoyish).", 'success');
+          });
+
+          CategoryManager.renderCategories();
+          CategoryManager.renderEditorial();
+          CategoryManager.renderCollectionTabs();
+          FilterEngine.syncAndRender(true);
+          CartManager.updateBadges();
+          FavoritesManager.updateBadge();
+          renderStaticSections();
+          AnimationController.initScrollReveal();
+          AnimationController.initPromoRotator();
+        } catch (err) {
+          NotificationSystem.notify("Ilovani ishga tushirishda xatolik yuz berdi.", 'error');
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
